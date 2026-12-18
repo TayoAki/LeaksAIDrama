@@ -26,3 +26,7 @@ pilot/keyframes/ep3/*
 # Python
 __pycache__/
 *.pyc
+
+# Animatic working files (rebuildable with pilot/tools/build_animatic.py)
+pilot/animatic/*/build/
+pilot/animatic/*/audio/

@@ -1,0 +1,82 @@
+# Episode 1 Animatic
+
+**Watch:** [`ep1-animatic.mp4`](ep1-animatic.mp4) (2:21, 51 shots, 9:16). **Timing sheet:** [`ep1-timing.md`](ep1-timing.md). **Shot list:** [`ep1-shots.json`](ep1-shots.json).
+
+A storyboard animatic of Episode 1 in format v2 ([`../format-v2.md`](../format-v2.md)): pencil sketches cut to the VO, with captions, the knocks, and simple camera moves. It's for judging **story, rhythm and coverage** before any money goes into video. It's not a look test.
+
+- **Every shot is timed to its line**, so the cut runs at the speed of the narration. The average is 2.8 s per shot, against 8–20 s glides in format v1.
+- **Labels:** the top-left shows the shot, its size and mode. Blue **NOW** marks the present-day confessional; gold **BREAK** marks young NeNe turning to camera. Narration captions are in italics; dialogue is labeled with the speaker.
+- **The voice is a temporary computer voice** (the open-source Piper engine, stock voices, nobody imitated). It's there for timing only. The experts' first rule is a real human voice, so replace it (below).
+- **Sketches are stand-ins:** generic drawn characters, not anyone's likeness. 50 frames cost $2.02.
+- **No music yet, on purpose.** Cut it dry first, then add music where it helps.
+
+## What to watch for
+
+1. Does it play like a film? Where does your attention drift?
+2. Which lines land better **seen** (NOW or BREAK) and which **heard**?
+3. Where do you want a reaction shot, an insert, or a longer hold?
+4. Which beats feel like pictures illustrating the VO instead of a scene? Those need on-camera action.
+
+## Replace the scratch voice with your own
+
+Record each line as a WAV file, name it as below, put it in `pilot/animatic/ep1/vo/`, and rebuild. Your file wins over the scratch one, and the cut re-times itself to your reading.
+
+```bash
+python3 pilot/tools/build_animatic.py 1 --step cut
+```
+
+| File | Who | Line |
+|---|---|---|
+| `1.1-1.wav` | Narrator | Everybody knows my name. I'm THE Original Housewife. I made TV history. |
+| `2.2-1.wav` | NeNe, to camera | And yes, I said what I said... |
+| `3.2-1.wav` | Narrator | but funny enough, my first acting job had nothing to do with television, |
+| `3.3-1.wav` | Narrator | it was pretending the man I loved wasn't hurting me… |
+| `4.2-1.wav` | The Man (off-screen) | Open this door. |
+| `4.4-1.wav` | Narrator | There was a time I couldn't wait for that man to walk through the door. |
+| `5.5-1.wav` | Nene | Don't open that door! |
+| `6.1-1.wav` | Narrator | I was twenty years old, in Atlanta with my girls. |
+| `6.2-1.wav` | Narrator | And baby, I looked so good, I would've asked ME to dance. |
+| `7.1-1.wav` | Narrator | My first thought? Hell no. |
+| `7.2-1.wav` | Narrator | Why is this man sweating like that? |
+| `7.3-1.wav` | Narrator | But he was six foot three, fine… |
+| `7.4-1.wav` | The Man | You gon' dance, or you just gon' stand there lookin' like that? |
+| `7.5-1.wav` | Narrator | and that voice? Honey. |
+| `7.6-1.wav` | Narrator | That smile right there? |
+| `7.7-1.wav` | Narrator | I wasn't acting then. |
+| `8.1-1.wav` | Narrator | He was my first serious boyfriend. A fast car, |
+| `8.2-1.wav` | Narrator | some fried chicken, |
+| `8.3-1.wav` | Narrator | and a man who made me laugh. |
+| `8.4-1.wav` | Narrator | Oo and when he looked at me, I felt like the only woman in Atlanta. |
+| `8.5-1.wav` | Narrator | Honey, I was in love. |
+| `9.1-1.wav` | Narrator | Now, meeting his mama? |
+| `9.3-1.wav` | His Mama | Well. Come on in, then. |
+| `9.4-1.wav` | Narrator | THAT'S what made us official. |
+| `10.2-1.wav` | Narrator | He put that gun down like it was just another piece of jewelry. |
+| `10.3-1.wav` | Narrator | I smiled. |
+| `10.4-1.wav` | Narrator | I got into bed. I pretended everything was fine. |
+| `10.5-1.wav` | NeNe, to camera | Come to think of it… that might've been my first audition. |
+| `10.6-1.wav` | Narrator | It was his birthday. |
+| `10.8-1.wav` | Narrator | But when those lights went out, I was the one making a wish. |
+| `10.9-1.wav` | Narrator | That night, the barrel was pointed at the wall. |
+| `10.10-1.wav` | Narrator | Years later… |
+| `10.11-1.wav` | Narrator | It was pointed at me. |
+| `11.1-1.wav` | Narrator | And there I was… giving the performance of my life. |
+| `11.2-1.wav` | Narrator | I would've told that man anything. |
+| `11.3-1.wav` | Narrator | I just needed him |
+| `11.4-1.wav` | Narrator | to open that door. |
+
+## Rebuilding from scratch
+
+The scratch voices, the drawings and the cut each come from one step of [`../tools/build_animatic.py`](../tools/build_animatic.py):
+
+```bash
+python3 pilot/tools/build_animatic.py 1 --step audio
+```
+```bash
+python3 pilot/tools/build_animatic.py 1 --step frames
+```
+```bash
+python3 pilot/tools/build_animatic.py 1 --step cut
+```
+
+The audio step needs the Piper voice engine (`pip install piper-tts`, plus the voice files named in the script, with `PIPER_PY` and `PIPER_VOICES` set). The frames step needs `OPENROUTER_API_KEY` and costs about $0.04 a frame. Redraw a single shot with `--step frames --redo 8.2`. Existing files are kept, so each step only makes what's missing.

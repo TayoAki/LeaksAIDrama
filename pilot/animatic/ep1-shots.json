@@ -1,0 +1,696 @@
+{
+ "episode": 1,
+ "title": "Open This Door",
+ "format": "v2 (beats built from cuts; NOW = present-day confessional; BREAK = young NeNe turns to camera)",
+ "characters": {
+  "NENE_NOW": "a glamorous middle-aged Black woman in an elegant dress",
+  "NENE_95": "a young Black woman (27) with a short finger-waved pixie cut, white crop top, denim shorts and a windbreaker tied at her waist",
+  "NENE_88": "a young Black woman (20) with a glossy asymmetrical bob, big hoop earrings and a fitted dress",
+  "MAN_88": "a tall broad Black man (26) with a high-top fade and a thick gold chain",
+  "MAN_95": "a tall broad Black man (33) with a short goatee in a black button-up shirt",
+  "DEE": "a young Black woman with box braids and a color-block windbreaker",
+  "MAMA": "an older Black woman in a floral church dress and pearl earrings"
+ },
+ "beats": [
+  {
+   "n": 1,
+   "title": "Confessional",
+   "shots": [
+    {
+     "id": "1.1",
+     "mode": "NOW",
+     "size": "MCU",
+     "move": "push",
+     "sketch": "NENE_NOW seated in an elegant armchair on a softly lit TV confessional set, looking just off camera, poised and amused",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "Everybody knows my name. I'm THE Original Housewife. I made TV history."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Freaknik, ATL",
+   "shots": [
+    {
+     "id": "2.1",
+     "mode": "PAST",
+     "size": "WIDE",
+     "move": "tilt_d",
+     "dur": 2.0,
+     "sketch": "high-angle wide view of a city street jammed bumper to bumper with 1990s cars, young people standing on car roofs waving towels, city skyline at the top"
+    },
+    {
+     "id": "2.2",
+     "mode": "BREAK",
+     "size": "CU",
+     "move": "push",
+     "sketch": "NENE_95 in the passenger seat of a convertible, lowering small sunglasses with one finger and looking straight into the lens with a sly half-smile",
+     "audio": [
+      {
+       "type": "break",
+       "text": "And yes, I said what I said..."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The kickback",
+   "shots": [
+    {
+     "id": "3.1",
+     "mode": "PAST",
+     "size": "ECU",
+     "move": "static",
+     "dur": 1.5,
+     "sketch": "a hand turning up the volume knob of a 1990s stereo, red plastic cups and string lights blurred behind"
+    },
+    {
+     "id": "3.2",
+     "mode": "PAST",
+     "size": "MS",
+     "move": "pan_r",
+     "sketch": "NENE_95 dancing and laughing with DEE in a small apartment at night, string lights, two partygoers blurred behind",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "but funny enough, my first acting job had nothing to do with television,"
+      }
+     ]
+    },
+    {
+     "id": "3.3",
+     "mode": "PAST",
+     "size": "CU",
+     "move": "push",
+     "sketch": "NENE_95 mid-dance, eyes closed, completely free",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "it was pretending the man I loved wasn't hurting me…"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "The knock",
+   "shots": [
+    {
+     "id": "4.1",
+     "mode": "PAST",
+     "size": "ECU",
+     "move": "shake",
+     "dur": 2.0,
+     "sketch": "a wooden front door shaking in its frame, a brass chain lock swinging",
+     "audio": [
+      {
+       "type": "sfx",
+       "name": "knock3"
+      }
+     ]
+    },
+    {
+     "id": "4.2",
+     "mode": "PAST",
+     "size": "MW",
+     "move": "static",
+     "dur": 2.0,
+     "sketch": "the small party frozen, three guests turning toward the front door, cups held still",
+     "audio": [
+      {
+       "type": "os",
+       "who": "THE MAN",
+       "text": "Open this door."
+      }
+     ]
+    },
+    {
+     "id": "4.3",
+     "mode": "PAST",
+     "size": "ECU",
+     "move": "static",
+     "dur": 1.4,
+     "sketch": "a hand frozen on a stereo volume knob"
+    },
+    {
+     "id": "4.4",
+     "mode": "PAST",
+     "size": "CU",
+     "move": "push",
+     "sketch": "NENE_95 frozen with a red cup at her lips, fear draining from her face",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "There was a time I couldn't wait for that man to walk through the door."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "The peephole",
+   "shots": [
+    {
+     "id": "5.1",
+     "mode": "PAST",
+     "size": "MS",
+     "move": "pan_r",
+     "dur": 1.8,
+     "sketch": "DEE in profile tiptoeing toward the front door, setting her cup on the floor"
+    },
+    {
+     "id": "5.2",
+     "mode": "PAST",
+     "size": "ECU",
+     "move": "push",
+     "dur": 1.2,
+     "sketch": "DEE's eye pressed to a brass door peephole"
+    },
+    {
+     "id": "5.3",
+     "mode": "PAST",
+     "size": "POV",
+     "move": "push",
+     "dur": 2.5,
+     "sketch": "fisheye view through a door peephole with a dark circular edge: MAN_95 on a dim landing, sweating, holding a pistol upright beside his face, staring at the peephole"
+    },
+    {
+     "id": "5.4",
+     "mode": "PAST",
+     "size": "ECU",
+     "move": "static",
+     "dur": 1.0,
+     "sketch": "DEE's eye jerking back from the peephole, wide with fear"
+    },
+    {
+     "id": "5.5",
+     "mode": "PAST",
+     "size": "CU",
+     "move": "shake",
+     "sketch": "NENE_95 backing away, whisper-screaming a warning",
+     "audio": [
+      {
+       "type": "sync",
+       "who": "NENE",
+       "text": "Don't open that door!"
+      }
+     ]
+    },
+    {
+     "id": "5.6",
+     "mode": "PAST",
+     "size": "MS",
+     "move": "push",
+     "dur": 1.5,
+     "sketch": "from behind: NENE_95 running down a narrow hallway with her heels in her hand"
+    },
+    {
+     "id": "5.7",
+     "mode": "PAST",
+     "size": "MS",
+     "move": "static",
+     "dur": 1.6,
+     "sketch": "inside a dark bedroom: NENE_95 slamming the door and pressing her back flat against it, breathing hard",
+     "audio": [
+      {
+       "type": "sfx",
+       "name": "slam"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Atlanta, 1988",
+   "shots": [
+    {
+     "id": "6.1",
+     "mode": "PAST",
+     "size": "MS",
+     "move": "pull",
+     "sketch": "nightclub double doors bursting open as NENE_88 and two girlfriends strut in arm in arm, neon haze",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "I was twenty years old, in Atlanta with my girls."
+      }
+     ]
+    },
+    {
+     "id": "6.2",
+     "mode": "PAST",
+     "size": "CU",
+     "move": "tilt_u",
+     "sketch": "NENE_88 checking her reflection in a mirrored column, satisfied smile",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "And baby, I looked so good, I would've asked ME to dance."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "The first dance",
+   "shots": [
+    {
+     "id": "7.1",
+     "mode": "PAST",
+     "size": "ECU",
+     "move": "static",
+     "sketch": "a bead of sweat sliding down MAN_88's temple",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "My first thought? Hell no."
+      }
+     ]
+    },
+    {
+     "id": "7.2",
+     "mode": "PAST",
+     "size": "MS",
+     "move": "push",
+     "sketch": "MAN_88 stepping off a crowded dance floor, grinning, walking toward camera",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "Why is this man sweating like that?"
+      }
+     ]
+    },
+    {
+     "id": "7.3",
+     "mode": "PAST",
+     "size": "OTS",
+     "move": "static",
+     "sketch": "low angle over NENE_88's shoulder: MAN_88 standing over her, smiling down",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "But he was six foot three, fine…"
+      }
+     ]
+    },
+    {
+     "id": "7.4",
+     "mode": "PAST",
+     "size": "CU",
+     "move": "static",
+     "sketch": "MAN_88 leaning down to speak into NENE_88's ear over the music",
+     "audio": [
+      {
+       "type": "sync",
+       "who": "THE MAN",
+       "text": "You gon' dance, or you just gon' stand there lookin' like that?"
+      }
+     ]
+    },
+    {
+     "id": "7.5",
+     "mode": "PAST",
+     "size": "CU",
+     "move": "static",
+     "sketch": "NENE_88 biting her lip and rolling her eyes, fighting a smile",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "and that voice? Honey."
+      }
+     ]
+    },
+    {
+     "id": "7.6",
+     "mode": "PAST",
+     "size": "CU",
+     "move": "push",
+     "sketch": "NENE_88's smile breaking wide open",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "That smile right there?"
+      }
+     ]
+    },
+    {
+     "id": "7.7",
+     "mode": "PAST",
+     "size": "ECU",
+     "move": "static",
+     "sketch": "his big hand closing around her hand",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "I wasn't acting then."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Falling",
+   "shots": [
+    {
+     "id": "8.1",
+     "mode": "PAST",
+     "size": "MS",
+     "move": "shake",
+     "sketch": "through a windshield at night: MAN_88 driving a late-80s sports coupe one-handed, NENE_88 screaming with laughter, a box of fried chicken on her lap",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "He was my first serious boyfriend. A fast car,"
+      }
+     ]
+    },
+    {
+     "id": "8.2",
+     "mode": "PAST",
+     "size": "CU",
+     "move": "static",
+     "sketch": "inside a parked car at night: MAN_88, wearing a short-sleeve shirt, holds a fried chicken drumstick out toward NENE_88 in the passenger seat; she laughs and swats his hand away, a paper box of chicken on her lap",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "some fried chicken,"
+      }
+     ]
+    },
+    {
+     "id": "8.3",
+     "mode": "PAST",
+     "size": "CU",
+     "move": "static",
+     "sketch": "NENE_88 laughing so hard she covers her mouth",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "and a man who made me laugh."
+      }
+     ]
+    },
+    {
+     "id": "8.4",
+     "mode": "PAST",
+     "size": "CU",
+     "move": "push",
+     "sketch": "MAN_88 on the hood of a car at a night lookout, gazing at her, city lights behind him",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "Oo and when he looked at me, I felt like the only woman in Atlanta."
+      }
+     ]
+    },
+    {
+     "id": "8.5",
+     "mode": "PAST",
+     "size": "CU",
+     "move": "static",
+     "sketch": "NENE_88 with her chin in her hand, dreamy",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "Honey, I was in love."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "His mama",
+   "shots": [
+    {
+     "id": "9.1",
+     "mode": "PAST",
+     "size": "MS",
+     "move": "static",
+     "sketch": "from inside a house: a screen door opening on NENE_88 holding a foil-covered dish, MAN_88 beside her",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "Now, meeting his mama?"
+      }
+     ]
+    },
+    {
+     "id": "9.2",
+     "mode": "PAST",
+     "size": "CU",
+     "move": "tilt_d",
+     "dur": 1.5,
+     "sketch": "MAMA looking the young woman up and down, unimpressed"
+    },
+    {
+     "id": "9.3",
+     "mode": "PAST",
+     "size": "MS",
+     "move": "static",
+     "sketch": "MAMA reaching up to straighten her son's collar, eyes still on the young woman",
+     "audio": [
+      {
+       "type": "sync",
+       "who": "HIS MAMA",
+       "text": "Well. Come on in, then."
+      }
+     ]
+    },
+    {
+     "id": "9.4",
+     "mode": "PAST",
+     "size": "MS",
+     "move": "pull",
+     "sketch": "NENE_88 stepping inside, glancing back at MAN_88, beaming",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "THAT'S what made us official."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "His birthday",
+   "shots": [
+    {
+     "id": "10.1",
+     "mode": "PAST",
+     "size": "MS",
+     "move": "static",
+     "dur": 1.8,
+     "sketch": "from behind: MAN_88 at a bedside nightstand unclasping his gold chain, a slice of birthday cake with a smoking candle beside him"
+    },
+    {
+     "id": "10.2",
+     "mode": "PAST",
+     "size": "ECU",
+     "move": "push",
+     "sketch": "a man's hand setting a pistol down beside a gold chain and a watch on a nightstand",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "He put that gun down like it was just another piece of jewelry."
+      }
+     ]
+    },
+    {
+     "id": "10.3",
+     "mode": "PAST",
+     "size": "CU",
+     "move": "static",
+     "sketch": "NENE_88 on the edge of the bed, switching on a careful smile",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "I smiled."
+      }
+     ]
+    },
+    {
+     "id": "10.4",
+     "mode": "PAST",
+     "size": "MS",
+     "move": "static",
+     "sketch": "NENE_88 sliding under the covers and pulling them up to her chin",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "I got into bed. I pretended everything was fine."
+      }
+     ]
+    },
+    {
+     "id": "10.5",
+     "mode": "BREAK",
+     "size": "CU",
+     "move": "push",
+     "sketch": "NENE_88 lying in bed, her eyes moving from the nightstand to look straight into the lens",
+     "audio": [
+      {
+       "type": "break",
+       "text": "Come to think of it… that might've been my first audition."
+      }
+     ]
+    },
+    {
+     "id": "10.6",
+     "mode": "PAST",
+     "size": "MS",
+     "move": "static",
+     "sketch": "MAN_88, happy and tipsy, kissing NENE_88's forehead in bed",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "It was his birthday."
+      }
+     ]
+    },
+    {
+     "id": "10.7",
+     "mode": "PAST",
+     "size": "ECU",
+     "move": "static",
+     "dur": 1.0,
+     "sketch": "a hand clicking off a brass bedside lamp",
+     "audio": [
+      {
+       "type": "sfx",
+       "name": "click"
+      }
+     ]
+    },
+    {
+     "id": "10.8",
+     "mode": "PAST",
+     "size": "CU",
+     "move": "static",
+     "sketch": "NENE_88 in the dark, a single blade of streetlight across her eyes, squeezing them shut like making a birthday wish",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "But when those lights went out, I was the one making a wish."
+      }
+     ]
+    },
+    {
+     "id": "10.9",
+     "mode": "PAST",
+     "size": "ECU",
+     "move": "static",
+     "sketch": "a pistol lying on a dark nightstand in a blade of streetlight, its barrel pointing at the wall",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "That night, the barrel was pointed at the wall."
+      }
+     ]
+    },
+    {
+     "id": "10.10",
+     "mode": "PAST",
+     "size": "ECU",
+     "move": "push",
+     "sketch": "the same pistol, closer, darkness all around it",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "Years later…"
+      }
+     ]
+    },
+    {
+     "id": "10.11",
+     "mode": "PAST",
+     "size": "OTS",
+     "move": "push",
+     "sketch": "over a man's shoulder in a 1990s living room: a pistol in MAN_95's hand in the foreground, NENE_95 soft in the background with her palms raised",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "It was pointed at me."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "The performance (flash-forward)",
+   "shots": [
+    {
+     "id": "11.1",
+     "mode": "PAST",
+     "size": "CU",
+     "move": "push",
+     "sketch": "NENE_95 with tears on her cheeks, smiling anyway, palms up and soft",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "And there I was… giving the performance of my life."
+      }
+     ]
+    },
+    {
+     "id": "11.2",
+     "mode": "PAST",
+     "size": "OTS",
+     "move": "static",
+     "sketch": "over MAN_95's shoulder: NENE_95 reaching up to touch his face, a pistol hanging at his side",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "I would've told that man anything."
+      }
+     ]
+    },
+    {
+     "id": "11.3",
+     "mode": "PAST",
+     "size": "ECU",
+     "move": "push",
+     "sketch": "a heavy brass deadbolt on a dark front door, locked",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "I just needed him"
+      }
+     ]
+    },
+    {
+     "id": "11.4",
+     "mode": "PAST",
+     "size": "ECU",
+     "move": "static",
+     "sketch": "NENE_95's eyes flicking toward the door",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "to open that door."
+      }
+     ]
+    },
+    {
+     "id": "11.5",
+     "mode": "CARD",
+     "dur": 1.6,
+     "card": "EPISODE 2 →"
+    }
+   ]
+  }
+ ]
+}
