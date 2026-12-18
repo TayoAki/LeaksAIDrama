@@ -13,6 +13,7 @@
 | [`prompts/`](prompts/00-start-here.md) | Image prompts for every first and last shot, a motion prompt for every frame, and the reference-sheet prompts. Start with `prompts/00-start-here.md`. MAGI-2 versions of the motion prompts, with settings and costs, are in `prompts/magi-2/`. |
 | [`tools/magi2_render.py`](tools/magi2_render.py) | Sends the clips to MAGI-2 through Sand AI's own API (default) or Sandbase's, with a spending cap and safe reruns. How to run it: `prompts/magi-2/README.md`. |
 | [`keyframes/`](keyframes/README.md) | Where the keyframe images go, and the 96 filenames the script expects. |
+| [`ai-filmmaking-lessons.md`](ai-filmmaking-lessons.md) | What AI filmmaking experts (directors, festival judges, micro-drama producers) say to do, and what it means for this pilot. |
 | [`format-v2.md`](format-v2.md) | **Proposal:** a new format based on studying *I, Tonya*: cuts inside every beat, a present-day confessional, young NeNe turning to camera on the hardest moments, and tone and sound rules. Not adopted yet. |
 | [`test-run.md`](test-run.md) | **Start here for the first MAGI-2 render:** a $2 test of the five riskiest clips, with the 6 references and 9 keyframes it needs, the run steps, and what counts as a pass. |
 
