@@ -6,6 +6,22 @@ pilot/keyframes/*
 !pilot/keyframes/README.md
 # The six stand-in reference images for the test run are small enough to keep
 !pilot/keyframes/refs/
+# The nine keyframes for the MAGI-2 test run
+!pilot/keyframes/ep1/
+pilot/keyframes/ep1/*
+!pilot/keyframes/ep1/2.3-first.jpg
+!pilot/keyframes/ep1/2.3-last.jpg
+!pilot/keyframes/ep1/6.3-last.jpg
+!pilot/keyframes/ep1/6.4-last.jpg
+!pilot/keyframes/ep2/
+pilot/keyframes/ep2/*
+!pilot/keyframes/ep2/5.3-first.jpg
+!pilot/keyframes/ep2/5.3-last.jpg
+!pilot/keyframes/ep3/
+pilot/keyframes/ep3/*
+!pilot/keyframes/ep3/4.1-first.jpg
+!pilot/keyframes/ep3/4.1-middle.jpg
+!pilot/keyframes/ep3/4.1-last.jpg
 
 # Python
 __pycache__/

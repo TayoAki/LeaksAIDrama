@@ -2,11 +2,7 @@
 
 **Why:** before spending about $38 on a full pass, check whether MAGI-2 can do the four hardest moves in the pilot. Each test clip runs 5 s instead of its full length. MAGI-2 compresses the timeline to fit, so this tests whether the move works, not its pacing.
 
-**Status:** the 6 reference images are made (stand-ins, in `pilot/keyframes/refs/`). 0 of 9 keyframes are made: OpenRouter refused them because the account balance is under its $1.00 minimum for images. After adding credit, make the keyframes with:
-```bash
-python3 pilot/tools/make_test_images.py
-```
-It skips the references that already exist and makes the 9 keyframes for about $1.20 (around $0.13 each). Use `--dry-run` first to see what it will send.
+**Status:** ready to run. The 6 reference images (`pilot/keyframes/refs/`) and the 9 keyframes are made, with stand-in faces, using OpenAI's image model through OpenRouter ($2.23 for all 15). `plan --test` passes: 10 of 10 keyframe slots found, no warnings, $2.00. One weak spot: in E1-6.4 the gun fills the frame on the nightstand but is small in the living-room shot, so MAGI-2 has to pull back as well as morph. That's the clip most likely to fail. To remake an image: `python3 pilot/tools/make_test_images.py --redo ep1/6.4-last`.
 
 | Test clip | Full → test | What could break | Start keyframe → end keyframe |
 |---|---|---|---|
