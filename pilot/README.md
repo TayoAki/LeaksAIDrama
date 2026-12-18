@@ -10,7 +10,7 @@
 | [`ep2-one-dance.md`](ep2-one-dance.md) | Episode 2, frame by frame |
 | [`ep3-the-performance.md`](ep3-the-performance.md) | Episode 3, frame by frame |
 | [`vo-script.md`](vo-script.md) | Clean VO and dialogue read for recording, timed to each frame |
-| [`prompts/`](prompts/00-start-here.md) | Image prompts for every first and last shot, a motion prompt for every frame, and the reference-sheet prompts. Start with `prompts/00-start-here.md`. |
+| [`prompts/`](prompts/00-start-here.md) | Image prompts for every first and last shot, a motion prompt for every frame, and the reference-sheet prompts. Start with `prompts/00-start-here.md`. MAGI-2 versions of the motion prompts, with settings and costs, are in `prompts/magi-2/`. |
 
 ## The pilot at a glance
 

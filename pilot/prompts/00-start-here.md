@@ -12,6 +12,7 @@ Every frame in the pilot gets three prompts:
 | [`ep1-prompts.md`](ep1-prompts.md) | Episode 1: 16 frames |
 | [`ep2-prompts.md`](ep2-prompts.md) | Episode 2: 14 frames |
 | [`ep3-prompts.md`](ep3-prompts.md) | Episode 3: 17 frames (Frame 5.3 reuses Episode 1, Frame 7.1) |
+| [`magi-2/`](magi-2/README.md) | **MAGI-2 versions of every motion prompt**, with per-clip settings, seven split frames and their middle keyframes. Use these, not the generic motion prompts, when animating in MAGI-2. |
 
 ## Workflow
 
