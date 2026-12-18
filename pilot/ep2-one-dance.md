@@ -103,8 +103,8 @@ INT. KITCHEN – DAY
 ### Frame 5.3 · 9 s
 INT. KITCHEN – TABLE, top-down
 - **First shot:** ECU, top-down, locked-off. A fresh bouquet of roses on the kitchen table beside a bag of frozen peas sweating on a dish towel.
-- **Last shot:** The same framing, on a different day. A new bouquet in the same spot, the old roses dead in the trash can at the edge of the frame.
-- **In between:** **An intentional time-lapse morph.** The camera never moves while the light shifts, the roses wilt, and new ones replace them.
+- **Last shot:** The same framing, on a different day. A new bouquet in the same spot beside a *fresh* bag of frozen peas (a new promise, and a new injury), the old roses dead in the trash can at the edge of the frame.
+- **In between:** **An intentional time-lapse morph.** The camera never moves while the light shifts, the roses wilt and the peas thaw away, then a new bouquet and a fresh bag of peas appear.
 - **VO / dialogue:**
   - `0:01` **VO:** "But every time he broke that promise…"
   - `0:05` **VO:** "he'd make me another one."

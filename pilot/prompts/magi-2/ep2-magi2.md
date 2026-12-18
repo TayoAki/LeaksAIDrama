@@ -159,14 +159,14 @@ Visual and sound continuity: Warm sunlight through the window, amber film look, 
 
 ### Clip 5.3 · 9 s
 ```
-Overview: A 9-second vertical 9:16 locked-off, top-down time-lapse of a kitchen table over several days, late 1980s, one continuous shot with no cuts and no people. Fresh roses lie beside a bag of frozen peas; they wilt and are replaced by a new bouquet, and the old ones end up in the trash. Bittersweet.
+Overview: A 9-second vertical 9:16 locked-off, top-down time-lapse of a kitchen table over several days, late 1980s, one continuous shot with no cuts and no people. Fresh roses lie beside a bag of frozen peas; the roses wilt and the peas thaw away, then a new bouquet and a fresh bag of frozen peas appear in the same spots, and the old roses end up in the trash. A cycle repeating.
 
 Shot 1 | 0–9 seconds | Another promise (one continuous time-lapse)
 At 0 seconds, top-down extreme close-up: a fresh bouquet of red roses in cellophane beside a bag of frozen peas sweating on a folded dish towel, in morning light.
 At 2 seconds, the time-lapse begins: light sweeps across the table, condensation spreads and dries, the peas disappear.
 At 5 seconds, the roses wilt and drop petals.
-At 7 seconds, a new bouquet appears in the same spot, and the dead roses lie in a trash can at the edge of the frame.
-At 9 seconds, end matching the last frame, in cooler afternoon light.
+At 7 seconds, a new bouquet of pale pink roses in cellophane and a fresh, frosted bag of frozen peas appear in the same spots on the towel, and the dead roses lie in a trash can at the edge of the frame.
+At 9 seconds, end matching the last frame exactly, in cooler afternoon light.
 
 Visual and sound continuity: Completely locked-off camera; warm morning light turning cooler; soft 35mm grain. Sound: a clock ticking fast, faint kitchen room tone. No people, no dialogue. No music, narration, subtitles, on-screen text, or watermark. One continuous take, no cuts.
 ```

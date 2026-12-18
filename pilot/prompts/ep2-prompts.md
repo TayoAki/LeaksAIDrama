@@ -232,7 +232,7 @@ Top-down extreme close-up, locked-off. A kitchen table in morning light: a fresh
 
 **Last shot**
 ```
-Top-down extreme close-up, locked-off, exactly the same framing. The same kitchen table in late-afternoon light, a different day: a new bouquet of roses in the same spot; at the edge of the frame, a trash can holding the old roses, dried and dead. Cooler light. Soft 35mm grain. Photorealistic cinematic film still, vertical 9:16, no text.
+Top-down extreme close-up, locked-off, exactly the same framing. The same kitchen table in late-afternoon light, a different day: a new bouquet of roses in the same spot beside a fresh bag of frozen peas on the folded dish towel; at the edge of the frame, a trash can holding the old roses, dried and dead. Cooler light. Soft 35mm grain. Photorealistic cinematic film still, vertical 9:16, no text.
 ```
 
 **Motion · 9 s**
@@ -240,7 +240,7 @@ Top-down extreme close-up, locked-off, exactly the same framing. The same kitche
 Start exactly on the first-shot image and end exactly on the last-shot image. Duration 9 seconds.
 Subject: the roses, the frozen peas, the trash can.
 Scene: her kitchen table, over several days, late 1980s.
-Action: a time-lapse: the light sweeps across the table, the frozen peas melt away, the roses wilt and are replaced by a fresh bouquet, and the dead ones end up in the trash.
+Action: a time-lapse: the light sweeps across the table, the frozen peas thaw and disappear, the roses wilt, then a fresh bouquet and a new bag of frozen peas appear in the same spots, and the dead roses end up in the trash.
 Dialogue: none. No people appear.
 Camera: completely locked-off; the world changes while the frame stays still.
 Light: morning to afternoon, warm to cool.

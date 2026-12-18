@@ -111,13 +111,17 @@ python3 pilot/tools/magi2_render.py status
 
 ## Results log
 
+First real run: Dec 18, 2026, on Sand AI. All five clips rendered, $2.00. Every file is 1080×1920, 25 fps, 5.2 s, with an AAC audio track, and the cut detector found no hard cuts in any of them.
+
 | Clip | Take file | Seed | Pass? | Notes |
 |---|---|---|---|---|
-| E1-2.3 | | | | |
-| E1-6.4 | | | | |
-| E2-5.3 | | | | |
-| E3-4.1a | | | | |
-| E3-4.1b | | | | |
+| E1-2.3 | `renders/ep1/2.3/draft5s-01.mp4` | 568537900 | **Pass** | Dee creeps in, the camera pushes into the brass fitting and opens into the fisheye, landing on the end keyframe. At 4 s the fitting reads a bit like a doorknob. |
+| E1-6.4 | `renders/ep1/6.4/draft5s-01.mp4` | 3368463417 | **Partial** | The gun holds still for 3 s, then MAGI-2 cross-dissolves into the living room instead of keeping the gun locked. It ends cleanly on the end keyframe and plays as a decent dissolve. The cause is the keyframes: the gun fills the frame on the nightstand but is small in the living room. Fix if wanted: remake `ep1/6.4-last` with the gun as big as in `6.3-last`. |
+| E2-5.3 | `renders/ep2/5.3/draft5s-01.mp4` | 174174618 | **Fail → fixed, re-rendering** | The roses wilted and the peas vanished, but it never reached the end keyframe. The cause was a mismatch in the prompts: the motion prompt removed the peas, while the end keyframe shows a fresh bag. The prompts now match the keyframe (a new bouquet *and* fresh peas: a new promise, a new injury). Re-rendering at the full 9 s. |
+| E3-4.1a | `renders/ep3/4.1a/draft5s-01.mp4` | 4129236009 | **Pass** | A smooth drift from the 11:48 clock across the dashboard to her profile and his hand on the gun, with no warping. |
+| E3-4.1b | `renders/ep3/4.1b/draft5s-01.mp4` | 3956096294 | **Pass** | Continues down to his hand, then back to the clock reading 11:58. The seam with 4.1a matches in pose and framing, with a slight brightness step; a 2–3 frame crossfade in the edit hides it. |
+
+**Audio:** every clip has sound at moderate levels (mean −33 to −42 dB). I can measure levels but not judge content, so check by ear for stray voices or music.
 
 (The seed of every take is in `pilot/renders/manifest.json` if Sandbase returns it. Otherwise the field shows the seed you sent, or null.)
 
