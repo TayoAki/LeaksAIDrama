@@ -24,7 +24,7 @@ At about three takes per clip, budget around $115. Audio is included in the pric
 | `enhance_prompt` | `false` | My recommendation: the prompts are already complete, and the enhancer could add cuts, music or dialogue. Turn it on for a clip that comes back flat. |
 | `seed` | Omit at first | Write down the seed of every take you keep, so you can re-render it. |
 
-The parameter names come from Sandbase's `/v1/run` API. Other hosts use different names: Wiro uses `ratio` and `inputImage`, and Ark-style APIs take a `content` array with `role: "first_frame"` and `role: "last_frame"`.
+The parameter names above are Sandbase's. On **Sand AI's own API** (the script's default), first and last frames only work through its Ark-compatible route: the frames go in a `content` list as `image_url` items with `role: "first_frame"` and `role: "last_frame"`, and the shape is `ratio` instead of `aspect_ratio`. The other settings keep the same names. The script builds the right body for whichever provider you choose.
 
 ## What changed from the generic prompts
 
@@ -57,17 +57,18 @@ Four frames ask for the hardest moves: **E1 2.3** (pushing through the peephole)
 
 ## Running the script
 
-[`../../tools/magi2_render.py`](../../tools/magi2_render.py) sends the clips to MAGI-2 through Sandbase's `/v1/run` API. It reads the prompts and settings straight from these episode files, so an edit to a prompt here goes out on the next run. It needs Python 3.8 or later and nothing else.
+[`../../tools/magi2_render.py`](../../tools/magi2_render.py) sends the clips to MAGI-2 through **Sand AI's own API** (the default, `--provider sandai`) or through **Sandbase** (`--provider sandbase`). It reads the prompts and settings straight from these episode files, so an edit to a prompt here goes out on the next run. It needs Python 3.8 or later and nothing else.
 
 1. **Put the keyframes in `pilot/keyframes/`** under the names listed in [`../../keyframes/README.md`](../../keyframes/README.md), for example `ep1/2.3-first.png`.
 2. **Check before spending anything.** This sends nothing; it shows which keyframes are missing or the wrong shape, and what the run would cost:
    ```bash
    python3 pilot/tools/magi2_render.py plan
    ```
-3. **Set your key** (Sandbase console → Developer → API Keys):
+3. **Set your key.** For Sand AI, create one at platform.sand.ai/app/keys/:
    ```bash
-   export SANDBASE_API_KEY=your-key-here
+   export SAND_API_KEY=your-key-here
    ```
+   For Sandbase, use `SANDBASE_API_KEY` (Sandbase console → Developer → API Keys) and add `--provider sandbase` to the commands below.
 4. **Test the four risky frames** (5 clips at 5 s each, about $2):
    ```bash
    python3 pilot/tools/magi2_render.py run --test --max-spend 3
@@ -89,16 +90,20 @@ How it behaves:
 - **Safe to rerun.** Every take goes into `pilot/renders/manifest.json`. A rerun polls clips that are still rendering instead of resubmitting them, skips clips that already have enough takes, and retries the ones that failed.
 - **More takes:** `--takes 3` keeps going until each selected clip has three finished takes. Videos land in `pilot/renders/ep1/2.4/take-01.mp4`, `take-02.mp4` and so on; short test runs are saved as `draft5s-01.mp4`, so they never count as finished takes.
 - **Busy errors are retried.** When Sandbase says the account is at its limit (HTTP 429), the request was refused and not charged, so the script waits and tries again. It never resends a request whose outcome is unclear, because that could bill twice. Those takes are marked `unknown`; check the Sandbase console before rerunning them.
-- **Two at a time by default,** the limit on Sandbase's lowest tier. Raise `--concurrency` if your plan allows more.
+- **How many at once:** 5 on Sand AI (extra accepted runs wait in Sand AI's queue) and 2 on Sandbase (its lowest tier refuses more). Sand AI allows only 20 status checks a minute, so the script checks each run every 20 s there, 8 s on Sandbase. Change either with `--concurrency` and `--poll`.
+- **Failed runs:** Sandbase says it doesn't bill them. Sand AI doesn't say either way, so the summary lists failed Sand AI runs separately instead of counting them as free.
 - **Images go inline** as `data:` URLs, so nothing needs hosting. If your images are already online, pass `--image-base-url https://…/keyframes` and the script sends `…/ep1/2.3-first.png`-style links instead.
 - **Other switches:** `--clips E1-2.4,E3-5.4`, `--seed 1234`, `--no-audio`, `--enhance`, `--duration 6`. Run with `--help` for the full list.
-- **Tested against a mock server, not the real API.** The first real run is the real test, so start with `--test`. Sandbase doesn't document every detail of `/v1/run`'s replies (error bodies, whether it echoes the seed), so the script stores whatever comes back in the manifest.
+- **Tested against mock servers built from each provider's docs, not the real APIs.** The first real run is the real test, so start with `--test`. Neither provider documents every detail of its replies, so the script stores what comes back (status, seed, error) in the manifest.
 
 ## Content checks
 
 Every request passes Sand AI's content checks, and a refused request isn't charged. Gun clips are the likeliest to be refused. The fallback keyframes for E1 6.4 and E2 6.2 are in the generic prompt files. Hosts also ask for consent from anyone whose face or voice appears, which the rights checklist in `../../README.md` already covers.
 
 ## Sources
+
+- [Sand AI: Ark-compatible generations (first and last frames)](https://platform.sand.ai/docs/ark-generations/)
+- [Sand AI: API keys](https://platform.sand.ai/docs/api-keys/) · [limits](https://platform.sand.ai/docs/limits/) · [errors](https://platform.sand.ai/docs/errors/) · [pricing](https://platform.sand.ai/docs/model-pricing/)
 
 - [MAGI-2 prompt guide (Sand AI)](https://sand.ai/resource/magi-2-prompt-guide/)
 - [MAGI-2 API (Sandbase)](https://www.sandbase.ai/models/sandai/magi-2)

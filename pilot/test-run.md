@@ -61,15 +61,16 @@ You want to see a ✓ next to all 10 keyframe slots (the middle image counts twi
 
 ## Step 4 — Run it
 
-Set your Sandbase key (Sandbase console → Developer → API Keys):
+Set your Sand AI key (create one at platform.sand.ai/app/keys/):
 ```bash
-export SANDBASE_API_KEY=your-key-here
+export SAND_API_KEY=your-key-here
 ```
+(On Sandbase instead: set `SANDBASE_API_KEY` and add `--provider sandbase` to the command below.)
 Send the five clips, capped at $3:
 ```bash
 python3 pilot/tools/magi2_render.py run --test --max-spend 3
 ```
-Two clips render at a time. If you stop it with Ctrl-C, clips already sent keep rendering on Sandbase, and the next `run --test` collects them without resending. The videos land in `pilot/renders/ep1/2.3/draft5s-01.mp4` and so on. Check progress any time:
+All five go to Sand AI at once (it queues them). If you stop it with Ctrl-C, clips already sent keep rendering on Sandbase, and the next `run --test` collects them without resending. The videos land in `pilot/renders/ep1/2.3/draft5s-01.mp4` and so on. Check progress any time:
 ```bash
 python3 pilot/tools/magi2_render.py status
 ```
