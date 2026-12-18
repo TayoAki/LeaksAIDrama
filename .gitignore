@@ -4,6 +4,8 @@ pilot/renders/
 # Keyframe images are large; keep only the naming guide in git
 pilot/keyframes/*
 !pilot/keyframes/README.md
+# The six stand-in reference images for the test run are small enough to keep
+!pilot/keyframes/refs/
 
 # Python
 __pycache__/

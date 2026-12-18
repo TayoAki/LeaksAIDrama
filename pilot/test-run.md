@@ -2,7 +2,11 @@
 
 **Why:** before spending about $38 on a full pass, check whether MAGI-2 can do the four hardest moves in the pilot. Each test clip runs 5 s instead of its full length. MAGI-2 compresses the timeline to fit, so this tests whether the move works, not its pacing.
 
-**Status:** 0 of 9 keyframes in `pilot/keyframes/`. Nothing can be sent until they're there.
+**Status:** the 6 reference images are made (stand-ins, in `pilot/keyframes/refs/`). 0 of 9 keyframes are made: OpenRouter refused them because the account balance is under its $1.00 minimum for images. After adding credit, make the keyframes with:
+```bash
+python3 pilot/tools/make_test_images.py
+```
+It skips the references that already exist and makes the 9 keyframes for about $1.20 (around $0.13 each). Use `--dry-run` first to see what it will send.
 
 | Test clip | Full → test | What could break | Start keyframe → end keyframe |
 |---|---|---|---|

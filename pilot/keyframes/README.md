@@ -4,7 +4,9 @@ Put the keyframe images here, named exactly as below, so `pilot/tools/magi2_rend
 
 Each image comes from the matching prompt in `pilot/prompts/ep*-prompts.md` (first shot, last shot) or `pilot/prompts/magi-2/ep*-magi2.md` (the seven middle keyframes). One image can start one clip and end another; the "Used by" column shows where.
 
-This folder is git-ignored apart from this file, because 96 full-size images would bloat the repo. Keep the originals somewhere backed up.
+This folder is git-ignored apart from this file and `refs/`, because 96 full-size images would bloat the repo. Keep the originals somewhere backed up.
+
+**`refs/`** holds the six reference images for the MAGI-2 test run (`DEE`, `KICKBACK`, `MAN_95`, `GUN`, `NENE_B`, `MAN_HOUSE`), made with OpenAI's image model through OpenRouter. The people are stand-ins, not real likenesses; NeNe's stand-in is only for testing camera moves. `pilot/tools/make_test_images.py` makes the test's nine keyframes from them and skips anything already here.
 
 
 ## ep1/
