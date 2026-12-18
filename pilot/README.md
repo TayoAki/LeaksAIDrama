@@ -11,6 +11,8 @@
 | [`ep3-the-performance.md`](ep3-the-performance.md) | Episode 3, frame by frame |
 | [`vo-script.md`](vo-script.md) | Clean VO and dialogue read for recording, timed to each frame |
 | [`prompts/`](prompts/00-start-here.md) | Image prompts for every first and last shot, a motion prompt for every frame, and the reference-sheet prompts. Start with `prompts/00-start-here.md`. MAGI-2 versions of the motion prompts, with settings and costs, are in `prompts/magi-2/`. |
+| [`tools/magi2_render.py`](tools/magi2_render.py) | Sends the clips to MAGI-2 through Sandbase's API, with a spending cap and safe reruns. How to run it: `prompts/magi-2/README.md`. |
+| [`keyframes/`](keyframes/README.md) | Where the keyframe images go, and the 96 filenames the script expects. |
 
 ## The pilot at a glance
 

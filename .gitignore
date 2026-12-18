@@ -1,0 +1,10 @@
+# Rendered videos and the render manifest (pilot/tools/magi2_render.py writes these)
+pilot/renders/
+
+# Keyframe images are large; keep only the naming guide in git
+pilot/keyframes/*
+!pilot/keyframes/README.md
+
+# Python
+__pycache__/
+*.pyc

@@ -53,7 +53,46 @@ The parameter names come from Sandbase's `/v1/run` API. Other hosts use differen
 
 ## Test the risky moves cheaply first
 
-Four clips ask for the hardest moves: **E1 2.3** (pushing through the peephole), **E1 6.4** (the gun morph), **E2 5.3** (the rose time-lapse) and **E3 4.1** (the car drift). Run each once at 4–6 s ($0.32–0.48) before the full length. MAGI-2 compresses the timeline to fit, so a short run shows whether the move works, not its pacing.
+Four frames ask for the hardest moves: **E1 2.3** (pushing through the peephole), **E1 6.4** (the gun morph), **E2 5.3** (the rose time-lapse) and **E3 4.1** (the car drift, which is two clips, 4.1a and 4.1b). Run each once at 4–6 s ($0.32–0.48) before the full length. MAGI-2 compresses the timeline to fit, so a short run shows whether the move works, not its pacing.
+
+## Running the script
+
+[`../../tools/magi2_render.py`](../../tools/magi2_render.py) sends the clips to MAGI-2 through Sandbase's `/v1/run` API. It reads the prompts and settings straight from these episode files, so an edit to a prompt here goes out on the next run. It needs Python 3.8 or later and nothing else.
+
+1. **Put the keyframes in `pilot/keyframes/`** under the names listed in [`../../keyframes/README.md`](../../keyframes/README.md), for example `ep1/2.3-first.png`.
+2. **Check before spending anything.** This sends nothing; it shows which keyframes are missing or the wrong shape, and what the run would cost:
+   ```bash
+   python3 pilot/tools/magi2_render.py plan
+   ```
+3. **Set your key** (Sandbase console → Developer → API Keys):
+   ```bash
+   export SANDBASE_API_KEY=your-key-here
+   ```
+4. **Test the four risky frames** (5 clips at 5 s each, about $2):
+   ```bash
+   python3 pilot/tools/magi2_render.py run --test --max-spend 3
+   ```
+5. **Render an episode, or everything:**
+   ```bash
+   python3 pilot/tools/magi2_render.py run --episode 3 --max-spend 15
+   ```
+   ```bash
+   python3 pilot/tools/magi2_render.py run --max-spend 40
+   ```
+6. **See what you have:**
+   ```bash
+   python3 pilot/tools/magi2_render.py status
+   ```
+
+How it behaves:
+- **Spending is capped.** `run` refuses to submit if the estimate is over `--max-spend` (default $5).
+- **Safe to rerun.** Every take goes into `pilot/renders/manifest.json`. A rerun polls clips that are still rendering instead of resubmitting them, skips clips that already have enough takes, and retries the ones that failed.
+- **More takes:** `--takes 3` keeps going until each selected clip has three finished takes. Videos land in `pilot/renders/ep1/2.4/take-01.mp4`, `take-02.mp4` and so on; short test runs are saved as `draft5s-01.mp4`, so they never count as finished takes.
+- **Busy errors are retried.** When Sandbase says the account is at its limit (HTTP 429), the request was refused and not charged, so the script waits and tries again. It never resends a request whose outcome is unclear, because that could bill twice. Those takes are marked `unknown`; check the Sandbase console before rerunning them.
+- **Two at a time by default,** the limit on Sandbase's lowest tier. Raise `--concurrency` if your plan allows more.
+- **Images go inline** as `data:` URLs, so nothing needs hosting. If your images are already online, pass `--image-base-url https://…/keyframes` and the script sends `…/ep1/2.3-first.png`-style links instead.
+- **Other switches:** `--clips E1-2.4,E3-5.4`, `--seed 1234`, `--no-audio`, `--enhance`, `--duration 6`. Run with `--help` for the full list.
+- **Tested against a mock server, not the real API.** The first real run is the real test, so start with `--test`. Sandbase doesn't document every detail of `/v1/run`'s replies (error bodies, whether it echoes the seed), so the script stores whatever comes back in the manifest.
 
 ## Content checks
 
