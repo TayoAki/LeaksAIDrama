@@ -131,9 +131,9 @@ INT./EXT. HIS MAMA'S HOUSE – DAY · Look A · warm grade · **1 frame · 11 s*
 INT. THE MAN'S BEDROOM – NIGHT (1988–89) · Look A · warm grade sliding to cold · **4 frames · 42 s**
 
 ### Frame 6.1 · 9 s
-- **First shot:** MS from behind THE MAN at his dresser, next to a half-eaten birthday cake with blown-out candles, unclasping his gold chain.
-- **Last shot:** ECU. The pistol beside the chain and watch in the foreground, soft; NENE's reflection sharp in the dresser mirror, sitting on the edge of the bed, switching on a smile.
-- **In between:** He sets down the chain, then the watch, then the gun, all with the same easy motion. The camera pushes over his shoulder onto the gun and racks focus to NeNe in the mirror.
+- **First shot:** MS from behind THE MAN, standing at the nightstand beside the bed and unclasping his gold chain. A slice of birthday cake with a blown-out candle sits on a paper plate on the nightstand.
+- **Last shot:** ECU. The pistol lying beside the chain and watch on the nightstand, soft in the foreground; NENE, sharp behind it, sitting on the edge of the bed and switching on a smile.
+- **In between:** He sets down the chain, then the watch, then the gun, all with the same easy motion and walks out of frame. The camera pushes down onto the gun and racks focus to NeNe behind it.
 - **VO / dialogue:**
   - `0:00` **VO:** "He put that gun down like it was just another piece of jewelry."
   - `0:06` **VO:** "I smiled."

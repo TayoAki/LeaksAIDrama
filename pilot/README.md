@@ -10,6 +10,7 @@
 | [`ep2-one-dance.md`](ep2-one-dance.md) | Episode 2, frame by frame |
 | [`ep3-the-performance.md`](ep3-the-performance.md) | Episode 3, frame by frame |
 | [`vo-script.md`](vo-script.md) | Clean VO and dialogue read for recording, timed to each frame |
+| [`prompts/`](prompts/00-start-here.md) | Image prompts for every first and last shot, a motion prompt for every frame, and the reference-sheet prompts. Start with `prompts/00-start-here.md`. |
 
 ## The pilot at a glance
 
@@ -105,8 +106,8 @@ Every word of your VO is in the pilot (651 words), in your order, with nothing c
 
 ## Next steps
 
-1. Build the character reference sheets: Looks A, B and C; THE MAN in both eras; HIS MAMA; DEE.
-2. Write the prompts for each frame: an image prompt for the first shot, one for the last shot, and a motion prompt for the move between them.
+1. Build the reference images from the prompts in `prompts/00-start-here.md` (characters, locations, props).
+2. Generate each frame's first and last shots, then animate them with the motion prompts. Start with Ep 3, Scene 5, which also sets Ep 1, Frame 7.1.
 3. Record the VO from `vo-script.md`. The timestamps place each line on its frame.
 
 ## Research sources
