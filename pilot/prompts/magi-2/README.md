@@ -53,7 +53,7 @@ The parameter names come from Sandbase's `/v1/run` API. Other hosts use differen
 
 ## Test the risky moves cheaply first
 
-Four frames ask for the hardest moves: **E1 2.3** (pushing through the peephole), **E1 6.4** (the gun morph), **E2 5.3** (the rose time-lapse) and **E3 4.1** (the car drift, which is two clips, 4.1a and 4.1b). Run each once at 4–6 s ($0.32–0.48) before the full length. MAGI-2 compresses the timeline to fit, so a short run shows whether the move works, not its pacing.
+Four frames ask for the hardest moves: **E1 2.3** (pushing through the peephole), **E1 6.4** (the gun morph), **E2 5.3** (the rose time-lapse) and **E3 4.1** (the car drift, which is two clips, 4.1a and 4.1b). Run each once at 4–6 s ($0.32–0.48) before the full length. The step-by-step plan, with every prompt it needs, is [`../../test-run.md`](../../test-run.md). MAGI-2 compresses the timeline to fit, so a short run shows whether the move works, not its pacing.
 
 ## Running the script
 
