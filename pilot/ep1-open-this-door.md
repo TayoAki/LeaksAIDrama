@@ -1,105 +1,186 @@
 # Episode 1 — "Open This Door"
 
-**Runtime:** ~2:20 · **Frames:** 49 · **Scenes:** 7
-**Hook (0–3 s):** NeNe's face, sunglasses down, straight down the lens: *"Everybody knows my name."*
-**Turn:** The knock. The voice she used to love is on the other side of the door with a gun.
-**Cliffhanger:** A flash-forward to the same night at his house. She is smiling through tears, he has the gun, the deadbolt is locked. *"I just needed him to open that door."*
+**Runtime:** ~2:57 · **Frames:** 16 · **Scenes:** 7
+**Hook (0–3 s):** the first shot of Frame 1.1. NeNe lowers her sunglasses straight into the lens: *"Everybody knows my name."*
+**Turn:** The knock. The voice she used to love is on the other side of the door, with a gun.
+**Cliffhanger:** A flash-forward to the same night at his house. She is smiling through tears, and the deadbolt is locked. *"I just needed him to open that door."*
 
-Legend: **VO** = narrator (present-day NeNe), always your words, verbatim · **O.S.** = off-screen voice · **✚** = a sync line I added · **Look A / Look B** = NeNe's two wardrobe and hair looks (see the README) · `E2-1.2` = Episode 2, frame 1.2
+**How to read a frame:** each frame is one continuous clip, 8–20 s long. The **first shot** and **last shot** are its start and end keyframes, and **In between** is the move the video model fills. Location, lighting and wardrobe stay the same inside a frame, so hard cuts only happen *between* frames. Times are seconds from the start of the frame. **VO** = narrator (present-day NeNe), your words verbatim · **O.S.** = off-screen · **✚** = a line I added · `E3 Frame 5.3` = Episode 3, Frame 5.3.
 
 ---
 
 ## Scene 1 — Freaknik, ATL
-EXT. PEACHTREE STREET – DAY (April 1995) · Look B · warm grade · **4 frames · 9 s**
+EXT. PEACHTREE STREET – DAY (April 1995) · Look B · warm grade · **1 frame · 10 s**
 
-| # | Sec | Shot | Picture | VO / Dialogue | Sound |
-|---|---|---|---|---|---|
-| 1.1 | 2.5 | CU, slow push-in, eye level | NENE (27) in the passenger seat of a convertible crawling through traffic, lowers her sunglasses with one finger and looks straight down the lens, half-smile. Bkg: Freaknik traffic, Atlanta skyline. | **VO:** "Everybody knows my name." | Car stereo bass, horns, crowd |
-| 1.2 | 2 | High-angle wide, slow tilt down (the tall frame stacks the street) | Bumper-to-bumper cars, students standing on roofs and hoods waving towels, sun flare over the skyline at the top of frame. *Supertitle: "ATLANTA · FREAKNIK, 1995"* | **VO:** "I'm THE Original Housewife." | Crowd swell, horns |
-| 1.3 | 2 | MS, handheld | NENE and DEE stand up through the open top, dancing, hair whipping, DEE yelling at someone on the sidewalk. | **VO:** "I made TV history." | Music |
-| 1.4 | 2.5 | CU, locked-off | NENE throws her head back laughing, then points right at the lens, lips pursed, all attitude. *Series title overlay, lower third.* | **VO:** "And yes, I said what I said..." | Music hit |
+### Frame 1.1 · 10 s
+- **First shot:** CU, eye level. NENE (27) in the passenger seat of a convertible crawling through Freaknik traffic, lowering her sunglasses with one finger, eyes straight down the lens, half-smile.
+- **Last shot:** High-angle wide. Bumper-to-bumper cars on Peachtree, students standing on roofs and hoods waving towels, the convertible small in the middle of the frame, the Atlanta skyline across the top. *Supertitle (edit): "ATLANTA · FREAKNIK, 1995"*
+- **In between:** NeNe holds the look, then the camera cranes up and back off her face until the whole street fills the tall frame.
+- **VO / dialogue:**
+  - `0:00` **VO:** "Everybody knows my name."
+  - `0:03` **VO:** "I'm THE Original Housewife."
+  - `0:06` **VO:** "I made TV history."
+- **Sound:** Car-stereo bass, horns, the crowd swelling as the camera rises.
 
 ## Scene 2 — The Kickback
-INT. SMALL APARTMENT – NIGHT (same night) · Look B · warm grade, then cold after the knock · **12 frames · 34 s**
+INT. SMALL APARTMENT – NIGHT (same night) · Look B · warm grade, cold after the knock · **4 frames · 46 s**
 
-| # | Sec | Shot | Picture | VO / Dialogue | Sound |
-|---|---|---|---|---|---|
-| 2.1 | 5 | MS, slow push-in through the room | About twelve guests, red cups, a box TV, string lights; NENE in the middle of the room dancing with DEE, everybody loose and laughing. | **VO:** "but funny enough, my first acting job had nothing to do with television," | Party music (original), chatter |
-| 2.2 | 4 | CU, slow push | NENE mid-laugh, eyes closed, shoulders rolling to the beat, completely free. | **VO:** "it was pretending the man I loved wasn't hurting me…" | Music |
-| 2.3 | 2 | ECU, locked-off | The front door jumps in its frame three times, the chain lock rattling against the wood. | — | **BOOM. BOOM. BOOM.** Music cuts dead. |
-| 2.4 | 2 | CU | NENE's laugh dies, her eyes snap to the door, her cup frozen at her lips. | — | Silence, fridge hum |
-| 2.5 | 2.5 | MS, eye level from beside the door | The whole room frozen, every head turned to the door, a GUEST's hand still on the stereo knob. | THE MAN (O.S., through the door): "Open this door." | Muffled voice |
-| 2.6 | 6 | CU, very slow push-in | NENE stands completely still as the color drains from her face; she knows that voice. | **VO:** "There was a time I couldn't wait for that man to walk through the door." | Low drone fades in |
-| 2.7 | 2 | MS, tracking with DEE | DEE tiptoes to the door, sets her cup on the floor, and leans her eye to the peephole. | — | Floorboard creak |
-| 2.8 | 3 | POV through the peephole, fisheye | THE MAN on the landing, 6'3", sweat running down his temple, chest heaving, a pistol raised beside his face, eyes locked on the peephole. | — | His breathing, muffled |
-| 2.9 | 1.5 | ECU | DEE's eye jerks back from the peephole, pupil wide. | — | Sharp inhale |
-| 2.10 | 2.5 | CU, handheld | NENE already backing away, whisper-screaming. | NENE: "Don't open that door!" | — |
-| 2.11 | 2 | MS, handheld tracking | NENE runs down the hallway toward the back with her heels in her hand, squeezing past a GUEST. | — | Footsteps, heartbeat |
-| 2.12 | 1.5 | MS, from inside the dark back bedroom | NENE slams the bedroom door and presses her back flat against it. | — | Door slam → **match cut** |
+### Frame 2.1 · 13 s
+- **First shot:** CU. NENE at the kickback, string lights behind her, head thrown back laughing, then pointing straight at the lens with her lips pursed. *Series title overlay (edit), lower third.*
+- **Last shot:** MS, wider. The small apartment: about twelve guests, red cups, a box TV; NENE in the middle of the room dancing with DEE, eyes closed, shoulders rolling. The front door is at the edge of the frame.
+- **In between:** The camera pulls slowly back from NeNe's face through the dancing guests until the whole room and the front door are in frame.
+- **VO / dialogue:**
+  - `0:00` **VO:** "And yes, I said what I said..."
+  - `0:03` **VO:** "but funny enough, my first acting job had nothing to do with television,"
+  - `0:08` **VO:** "it was pretending the man I loved wasn't hurting me…"
+- **Sound:** Party music (original), chatter, laughter.
+
+### Frame 2.2 · 14 s
+- **First shot:** ECU, locked-off. The front door jumping in its frame three times, the chain lock rattling against the wood.
+- **Last shot:** CU. NENE frozen with her cup at her lips, the color drained from her face.
+- **In between:** The music cuts dead. The camera pulls back from the door and pans across the frozen room (heads turning, a GUEST's hand still on the stereo knob), settles on NeNe, and pushes in slowly as she recognizes the voice.
+- **VO / dialogue:**
+  - `0:03` THE MAN (O.S., through the door): "Open this door."
+  - `0:07` **VO:** "There was a time I couldn't wait for that man to walk through the door."
+- **Sound:** **BOOM. BOOM. BOOM.** at 0:00 (this recording is the series' signature; reuse it everywhere). Silence, a fridge hum, a low drone under the VO.
+
+### Frame 2.3 · 9 s
+- **First shot:** MS, profile. DEE tiptoeing to the door, setting her cup on the floor, leaning her eye toward the peephole.
+- **Last shot:** POV through the peephole, fisheye. THE MAN on the landing, 6'3", sweat running down his temple, chest heaving, a pistol raised beside his face, eyes locked on the peephole.
+- **In between:** The camera tracks with Dee, then pushes past her cheek into the peephole, and the image bends into the fisheye.
+- **VO / dialogue:** none
+- **Sound:** A floorboard creak; his muffled breathing on the other side.
+
+### Frame 2.4 · 10 s
+- **First shot:** ECU. DEE's eye jerking back from the peephole, pupil wide.
+- **Last shot:** MS, inside the dark back bedroom. NENE slamming the bedroom door and pressing her back flat against it.
+- **In between:** The camera whips off Dee to NeNe, who is already backing away. She whisper-screams, spins, and runs down the hallway with her heels in her hand; the handheld camera chases her into the back bedroom, where she turns and slams the door.
+- **VO / dialogue:**
+  - `0:02` NENE: "Don't open that door!"
+- **Sound:** A sharp inhale, footsteps, a heartbeat, the door slam. → **match cut** to Frame 3.1.
 
 ## Scene 3 — The First Dance
-INT. ATLANTA CLUB – NIGHT (1988) · Look A · warm grade · **9 frames · 28.5 s**
+INT. ATLANTA CLUB – NIGHT (1988) · Look A · warm grade · **3 frames · 36 s**
 
-| # | Sec | Shot | Picture | VO / Dialogue | Sound |
-|---|---|---|---|---|---|
-| 3.1 | 4 | MS, backward tracking | **Match cut from the slammed door:** NENE (20) shoves open the club's double doors with two GIRLFRIENDS on her arms and struts into colored light. *Supertitle: "ATLANTA, 1988"* | **VO:** "I was twenty years old, in Atlanta with my girls." | Late-80s club track (original), crowd |
-| 3.2 | 5 | Slow tilt up, heels to face | NENE stops at a mirrored column, checks her reflection, smooths her dress, and approves. | **VO:** "And baby, I looked so good, I would've asked ME to dance." | Music |
-| 3.3 | 2.5 | MS | THE MAN steps off the dance floor and heads straight for NENE, tall and grinning, shirt clinging, sweat on his forehead. | **VO:** "My first thought? Hell no." | Music |
-| 3.4 | 2.5 | ECU | A bead of sweat slides down THE MAN's temple. *Frame it exactly like the peephole shot 2.8.* | **VO:** "Why is this man sweating like that?" | Music dips |
-| 3.5 | 3 | Low-angle MS (his height over her) | THE MAN stands over NENE, who has to tip her head back to look up at him; he smiles down. | **VO:** "But he was six foot three, fine…" | — |
-| 3.6 | 4 | CU, over NENE's shoulder | THE MAN leans down to NENE's ear over the music. | ✚ THE MAN: "You gon' dance, or you just gon' stand there lookin' like that?" | Music under |
-| 3.7 | 2.5 | CU | NENE bites her lip, fighting a smile, and rolls her eyes up to the ceiling. | **VO:** "and that voice? Honey." | — |
-| 3.8 | 2.5 | CU, slow push | NENE's smile breaks wide open, real and helpless. | **VO:** "That smile right there?" | — |
-| 3.9 | 2.5 | ECU | THE MAN's big hand closes around NENE's hand and pulls her toward the floor. *(Reused in E2-1.2.)* | **VO:** "I wasn't acting then." | Music swells |
+### Frame 3.1 · 11 s
+- **First shot:** MS. **Match cut from the slammed door:** the club's double doors burst open, and NENE (20) struts through into colored light with two GIRLFRIENDS on her arms. *Supertitle (edit): "ATLANTA, 1988"*
+- **Last shot:** CU. NENE's face in a mirrored column, checking her reflection, approving.
+- **In between:** The camera backs up ahead of the three girls, then drifts with NeNe as she peels off to the mirrored column and smooths her dress, tilting up from her heels to her reflection.
+- **VO / dialogue:**
+  - `0:00` **VO:** "I was twenty years old, in Atlanta with my girls."
+  - `0:05` **VO:** "And baby, I looked so good, I would've asked ME to dance."
+- **Sound:** A late-80s club track (original), the crowd.
+
+### Frame 3.2 · 11 s
+- **First shot:** ECU. A bead of sweat sliding down THE MAN's temple. *Frame it exactly like the last shot of Frame 2.3, the peephole.*
+- **Last shot:** Low-angle MS over NENE's shoulder. THE MAN standing over her, smiling down; she has to tip her head back to look at him.
+- **In between:** The camera pulls back from his temple as he steps off the dance floor and walks straight up to NeNe, until her shoulder slides into the foreground.
+- **VO / dialogue:**
+  - `0:00` **VO:** "My first thought? Hell no."
+  - `0:03` **VO:** "Why is this man sweating like that?"
+  - `0:07` **VO:** "But he was six foot three, fine…"
+- **Sound:** The music dips under the VO.
+
+### Frame 3.3 · 14 s
+- **First shot:** CU over NENE's shoulder. THE MAN leaning down to her ear over the music.
+- **Last shot:** ECU. THE MAN's big hand closing around NENE's hand.
+- **In between:** The camera arcs around to NeNe's face: she bites her lip, rolls her eyes up to the ceiling, and then the smile breaks wide open. The camera tilts down her arm as he takes her hand.
+- **VO / dialogue:**
+  - `0:00` ✚ THE MAN: "You gon' dance, or you just gon' stand there lookin' like that?"
+  - `0:05` **VO:** "and that voice? Honey."
+  - `0:08` **VO:** "That smile right there?"
+  - `0:11` **VO:** "I wasn't acting then."
+- **Sound:** The music swells as he pulls her toward the floor.
 
 ## Scene 4 — Falling
-MONTAGE – 1988–89 · Look A · warm grade · **5 frames · 14.5 s**
+MONTAGE (1988–89) · Look A · warm grade · **2 frames · 18 s**
 
-| # | Sec | Shot | Picture | VO / Dialogue | Sound |
-|---|---|---|---|---|---|
-| 4.1 | 3 | MS, car-mounted | Night street: a late-80s sports coupe whips around a corner, THE MAN driving one-handed, NENE in the passenger seat screaming with laughter. | **VO:** "He was my first serious boyfriend. A fast car," | Engine roar |
-| 4.2 | 2 | MS, two-shot in a parked car | Outside a chicken spot, THE MAN feeds NENE a piece of fried chicken and she swats his hand away, both laughing. | **VO:** "some fried chicken," | Paper bag rustle |
-| 4.3 | 2 | CU | NENE laughs so hard she covers her mouth with a greasy hand. | **VO:** "and a man who made me laugh." | — |
-| 4.4 | 5 | CU, NENE's POV, slow push | THE MAN looks at NENE like nothing else exists, warm light, everything behind him soft. *(Reused in E3-5.3.)* | **VO:** "Oo and when he looked at me, I felt like the only woman in Atlanta." | Music softens |
-| 4.5 | 2.5 | CU | NENE, chin in her hand, dreamy, gone. | **VO:** "Honey, I was in love." | — |
+### Frame 4.1 · 9 s
+- **First shot:** MS through the windshield, car-mounted. THE MAN driving a late-80s sports coupe one-handed around a corner at night, NENE in the passenger seat screaming with laughter, a box of fried chicken on her lap.
+- **Last shot:** CU. NENE laughing so hard she covers her mouth with a greasy hand as THE MAN holds a piece of chicken out to her.
+- **In between:** Streetlights swing across the windshield as the car takes the corner; the camera pushes in on NeNe.
+- **VO / dialogue:**
+  - `0:00` **VO:** "He was my first serious boyfriend. A fast car,"
+  - `0:04` **VO:** "some fried chicken,"
+  - `0:06` **VO:** "and a man who made me laugh."
+- **Sound:** Engine roar, a rustling paper box, her laughter.
+
+### Frame 4.2 · 9 s
+- **First shot:** CU, NENE's POV. THE MAN looking at her like nothing else exists, in warm light, the Atlanta skyline soft behind him. *This is "the look"; Episode 2 echoes it.*
+- **Last shot:** CU. NENE, chin in her hand, dreamy, gone.
+- **In between:** They sit on the hood of the coupe at a lookout over the city; the camera slowly arcs from his face to hers.
+- **VO / dialogue:**
+  - `0:00` **VO:** "Oo and when he looked at me, I felt like the only woman in Atlanta."
+  - `0:06` **VO:** "Honey, I was in love."
+- **Sound:** The music softens; night insects.
 
 ## Scene 5 — His Mama
-INT./EXT. HIS MAMA'S HOUSE – DAY · Look A · warm grade · **4 frames · 10.5 s**
+INT./EXT. HIS MAMA'S HOUSE – DAY · Look A · warm grade · **1 frame · 11 s**
 
-| # | Sec | Shot | Picture | VO / Dialogue | Sound |
-|---|---|---|---|---|---|
-| 5.1 | 2.5 | MS, from inside the doorway | The front door opens on NENE clutching a foil-covered dish, THE MAN beside her; HIS MAMA (50s, pressed and polished) looks NENE up and down. | **VO:** "Now, meeting his mama?" | Screen-door creak |
-| 5.2 | 2 | CU | NENE smiles too hard, holding the dish like a shield. | — | — |
-| 5.3 | 3 | MS | HIS MAMA reaches past NENE and straightens her son's collar, then turns back to NENE. *(Echoed in E3-8.2.)* | ✚ HIS MAMA: "Well. Come on in, then." | — |
-| 5.4 | 3 | MS, following | NENE steps over the threshold, glancing back at THE MAN, beaming. | **VO:** "THAT'S what made us official." | Gospel on a radio inside |
+### Frame 5.1 · 11 s
+- **First shot:** MS from inside the house, HIS MAMA's shoulder in the foreground. The front door swings open on NENE clutching a foil-covered dish, THE MAN beside her.
+- **Last shot:** MS. NENE stepping over the threshold, glancing back at THE MAN, beaming.
+- **In between:** HIS MAMA (50s, pressed and polished) looks NeNe up and down while NeNe smiles too hard. Mama reaches past her and straightens her son's collar *(Episode 3, Frame 8.1 echoes this)*, then speaks; the camera backs up to let NeNe in.
+- **VO / dialogue:**
+  - `0:00` **VO:** "Now, meeting his mama?"
+  - `0:05` ✚ HIS MAMA: "Well. Come on in, then."
+  - `0:08` **VO:** "THAT'S what made us official."
+- **Sound:** A screen-door creak; gospel on a radio inside.
 
 ## Scene 6 — His Birthday
-INT. THE MAN'S BEDROOM – NIGHT (1988–89) · Look A · warm grade sliding to cold · **11 frames · 31 s**
+INT. THE MAN'S BEDROOM – NIGHT (1988–89) · Look A · warm grade sliding to cold · **4 frames · 42 s**
 
-| # | Sec | Shot | Picture | VO / Dialogue | Sound |
-|---|---|---|---|---|---|
-| 6.1 | 2 | MS, from behind THE MAN | THE MAN at his dresser beside a half-eaten birthday cake with blown-out candles, unclasps his gold chain and watch and sets them down. | — | Candle smoke hiss, party noise from another room |
-| 6.2 | 5 | ECU, slow push | THE MAN's hand lays a pistol beside the chain and watch with the same easy motion. | **VO:** "He put that gun down like it was just another piece of jewelry." | — |
-| 6.3 | 2 | CU | NENE on the edge of the bed sees the gun; a flicker of fear, then she switches on a smile. | **VO:** "I smiled." | — |
-| 6.4 | 3 | MS | NENE slides under the covers and pulls them up to her chin. | **VO:** "I got into bed. I pretended everything was fine." | Sheets |
-| 6.5 | 4.5 | CU, slow push | NENE lies very still, eyes fixed on the nightstand. | **VO:** "Come to think of it… that might've been my first audition." | — |
-| 6.6 | 2 | MS | THE MAN, birthday-buzzed and happy, drops into bed and kisses NENE's forehead. | **VO:** "It was his birthday." | Bedsprings |
-| 6.7 | 1.5 | ECU | THE MAN's hand clicks off the lamp. | — | Click. Dark. |
-| 6.8 | 4.5 | CU, locked-off, low light | NENE in the dark, a blade of streetlight across her eyes; she squeezes them shut like a child making a birthday wish. | **VO:** "But when those lights went out, I was the one making a wish." | Room tone, a distant car |
-| 6.9 | 2.5 | ECU | The gun on the nightstand in the blade of streetlight, its barrel pointed at the wall. | **VO:** "That night, the barrel was pointed at the wall." | — |
-| 6.10 | 2 | ECU, slow push toward the barrel | Same gun, the camera crawling closer as the sound drains out. | **VO:** "Years later…" | Sound drains to silence |
-| 6.11 | 2 | **Match cut**, low over-the-shoulder behind THE MAN | Same gun, years later, now in THE MAN's extended hand, aimed at NENE (Look B) in soft focus beyond it. | **VO:** "It was pointed at me." | One heartbeat |
+### Frame 6.1 · 9 s
+- **First shot:** MS from behind THE MAN at his dresser, next to a half-eaten birthday cake with blown-out candles, unclasping his gold chain.
+- **Last shot:** ECU. The pistol beside the chain and watch in the foreground, soft; NENE's reflection sharp in the dresser mirror, sitting on the edge of the bed, switching on a smile.
+- **In between:** He sets down the chain, then the watch, then the gun, all with the same easy motion. The camera pushes over his shoulder onto the gun and racks focus to NeNe in the mirror.
+- **VO / dialogue:**
+  - `0:00` **VO:** "He put that gun down like it was just another piece of jewelry."
+  - `0:06` **VO:** "I smiled."
+- **Sound:** Candle-smoke hiss, party noise from another room.
 
-> **6.11 generation note:** the strongest version is a POV straight down the barrel, but many video models will refuse a gun aimed at a person or at the viewer. The over-the-shoulder version keeps the threat readable with NeNe out of focus. If that is refused too, cut from 6.10 straight to 7.1.
+### Frame 6.2 · 13 s
+- **First shot:** MS. NENE sliding under the covers and pulling them up to her chin.
+- **Last shot:** CU. THE MAN, birthday-buzzed and happy, kissing NENE's forehead; her open eyes look past him toward the nightstand.
+- **In between:** The camera pushes slowly in on NeNe as she lies very still, eyes fixed on the nightstand; he drops into bed beside her.
+- **VO / dialogue:**
+  - `0:00` **VO:** "I got into bed. I pretended everything was fine."
+  - `0:04` **VO:** "Come to think of it… that might've been my first audition."
+  - `0:10` **VO:** "It was his birthday."
+- **Sound:** Sheets, bedsprings.
+
+### Frame 6.3 · 12 s
+- **First shot:** ECU. THE MAN's hand on the switch of the nightstand lamp, the gun just visible beside it.
+- **Last shot:** ECU. The gun on the nightstand in a blade of streetlight, its barrel pointed at the wall.
+- **In between:** Click, and the room goes dark. The camera rises to NeNe's face in the blade of streetlight as she squeezes her eyes shut like a child making a birthday wish, then drifts back down across the pillow to the gun.
+- **VO / dialogue:**
+  - `0:02` **VO:** "But when those lights went out, I was the one making a wish."
+  - `0:08` **VO:** "That night, the barrel was pointed at the wall."
+- **Sound:** The lamp click, room tone, a distant car.
+
+### Frame 6.4 · 8 s
+- **First shot:** ECU. The same gun on the nightstand. *Identical to the last shot of Frame 6.3.*
+- **Last shot:** Low over-the-shoulder shot behind THE MAN, years later in his living room. The same gun, now in his extended hand, aimed at NENE (Look B), who is soft-focus beyond it.
+- **In between:** **An intentional morph.** The gun stays locked in the center of the frame while the camera creeps toward it, the bedroom dissolves into his living room years later, and his hand rises into frame and closes around the gun.
+- **VO / dialogue:**
+  - `0:02` **VO:** "Years later…"
+  - `0:05` **VO:** "It was pointed at me."
+- **Sound:** All sound drains out; one heartbeat on "me."
+
+> **Generation note:** many video models refuse a gun aimed at a person. If this last shot is refused, end on the gun in his hand aimed off-frame toward her, and let the VO carry the threat.
 
 ## Scene 7 — Flash-Forward: The Performance
-INT. THE MAN'S HOUSE – NIGHT (Freaknik night, years later) · Look B · cold grade · **4 frames · 10.5 s, plus a 1.5 s end card**
-*These frames are cut from the Episode 3, Scene 5 generations. Generate that scene first and use it twice.*
+INT. THE MAN'S HOUSE – NIGHT (Freaknik night, 1995) · Look B · cold grade · **1 frame · 12 s, plus a 1.5 s end card**
+*Same clip as Episode 3, Frame 5.3. Generate it once (with the rest of Episode 3, Scene 5) and use it in both episodes.*
 
-| # | Sec | Shot | Picture | VO / Dialogue | Sound |
-|---|---|---|---|---|---|
-| 7.1 | 4 | CU, slow push | NENE with tears on her cheeks, smiling anyway, nodding, palms up and soft. *(Same set-up as E3-5.6.)* | **VO:** "And there I was… giving the performance of my life." | Low drone |
-| 7.2 | 2.5 | Over NENE's shoulder onto THE MAN | NENE reaches up and touches THE MAN's face, his gun hand hanging at his side. *(Same set-up as E3-5.5.)* | **VO:** "I would've told that man anything." | His breathing |
-| 7.3 | 2 | ECU | The deadbolt on the front door behind him, locked. *(Same as E3-5.1.)* | **VO:** "I just needed him" | — |
-| 7.4 | 2 | ECU | NENE's eyes flick to the door and back to him. | **VO:** "to open that door." | Heartbeat stops |
-| — | 1.5 | Edit card (no generation) | Black. "EPISODE 2 →" | — | — |
+### Frame 7.1 · 12 s
+- **First shot:** CU. NENE with tears on her cheeks, smiling anyway, nodding, palms up and soft.
+- **Last shot:** ECU. The deadbolt on the front door behind THE MAN, locked.
+- **In between:** NeNe reaches up and touches THE MAN's face; his gun hand hangs at his side. Her eyes flick past him to the door, and the camera drifts past his shoulder and settles on the deadbolt.
+- **VO / dialogue:**
+  - `0:00` **VO:** "And there I was… giving the performance of my life."
+  - `0:05` **VO:** "I would've told that man anything."
+  - `0:08` **VO:** "I just needed him to open that door."
+- **Sound:** A low drone, his breathing; the heartbeat stops on "door."
+
+**Edit card · 1.5 s:** Black. "EPISODE 2 →" (no generation)
