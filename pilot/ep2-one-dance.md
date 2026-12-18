@@ -10,7 +10,7 @@ Legend: **VO** = narrator, your words verbatim · **O.S.** = off-screen · **✚
 ---
 
 ## Scene 1 — Cold Open: The Earring
-EXT. PARTY HOUSE – SIDE YARD – NIGHT (late 1980s) · Look A · cold grade · **4 frames · 15 s**
+EXT. PARTY HOUSE – SIDE YARD – NIGHT (early in the relationship; no year on screen) · Look A · cold grade · **4 frames · 15 s**
 
 | # | Sec | Shot | Picture | VO / Dialogue | Sound |
 |---|---|---|---|---|---|

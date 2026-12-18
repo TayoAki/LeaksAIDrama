@@ -36,7 +36,7 @@ One frame = **one generated shot**: you make a 9:16 keyframe image (1080×1920),
 1. **A face in the first frame.** Vertical apps live or die on the first 3 seconds, so your Freaknik montage opens on NeNe looking straight down the lens.
 2. **The match cut into the flashback.** She slams the back-bedroom door in terror (E1-2.12) and, at 20, shoves open the club doors in joy (E1-3.1).
 3. **Six short on-camera lines (✚),** because a drama that is 100% narration plays like a documentary. His line when they meet gives *"and that voice? Honey"* something to land on. *"You love me?" / "You know I do."* is the one lie your VO talks about. The officer's *"Ma'am… you alright?"* sets up *"When I told somebody I was alright… I wasn't acting."*
-4. **Bridges where the VO jumps** (the first hit, the walk out of the kickback, the officer). Each one is marked in the episode file and listed under open questions below.
+4. **Bridges where the VO jumps** (the first hit, the walk out of the kickback, the officer). Each one is marked in the episode file and recorded under Decisions below.
 
 ## Motifs (they connect the three episodes)
 
@@ -50,8 +50,8 @@ One frame = **one generated shot**: you make a 9:16 keyframe image (1080×1920),
 
 | Character | Notes |
 |---|---|
-| **NENE**, Look A (20, late 1980s) | Club and romance years. Big gold hoop earrings (they pay off in Ep 2), fitted jewel-tone dress, bold red lip, period hair. |
-| **NENE**, Look B (mid-20s, Freaknik night, mid-1990s) | **One outfit, used in every Freaknik-night frame:** E1 Scenes 1, 2 and 7; E2-7.4; E3 Scenes 1–6. Sunglasses only in E1-1.1. |
+| **NENE**, Look A (20, 1988) | Club and romance years. Big gold hoop earrings (they pay off in Ep 2), fitted jewel-tone dress, bold red lip, period hair. |
+| **NENE**, Look B (27, Freaknik, April 1995) | **One outfit, used in every Freaknik-night frame:** E1 Scenes 1, 2 and 7; E2-7.4; E3 Scenes 1–6. Sunglasses only in E1-1.1. |
 | **NENE**, Look C (two weeks later) | Relaxed, at home, no makeup, an easy smile. |
 | **THE MAN** | 6'3", broad, a charming smile, gold chain; sweats when he's worked up. Late-80s and mid-90s grooming. **Never named on screen.** |
 | **HIS MAMA** | 50s, pressed and church-ready, protective of her son. Never named. |
@@ -84,25 +84,30 @@ One frame = **one generated shot**: you make a 9:16 keyframe image (1080×1920),
 - If any VO lines come from her memoir or from interviews, clear them with whoever holds those rights.
 - **AI disclosure:** TikTok, YouTube and Meta all require you to label realistic AI-generated content. Check the rules of each place you post.
 
-## Open questions (they decide some frames)
+## Decisions
 
-1. **Years.** About when did they meet (she was 20), and what year was the Freaknik night? This sets the wardrobe, cars and music.
-2. **Where they met.** I used a club because of the dancing and the sweat.
-3. **The first hit.** I placed it in the party's side yard.
-4. **The biggest gap:** between "I must've been convincing" and "that officer's face." Who called the police? Did he let her go? Where was the officer?
-5. **The arrest.** Your VO implies about two weeks in custody, so I showed him cuffed that night. Is that right?
-6. **After his mama got him out.** The three-knock stinger is a placeholder. What really happened next?
-7. **Series title,** for the overlay on E1-1.4.
+| Question | Decision | Where it shows |
+|---|---|---|
+| Years | **1988** for the meeting and romance, **Freaknik 1995** for the night of the kickback, shown as on-screen text. NeNe is 20 in 1988 and 27 at Freaknik. | Supertitles on E1-1.2 and E1-3.1. Ep 2 gets no year, because the year of the first hit isn't known. |
+| How the police got there | **The bridge stays as written:** he unlocks the door, and the police lights are already outside. The pilot never says who called. | E3-5.10, E3-6.1 |
+| The arrest | **That night, at his house.** | E3-6.5 |
+| Final beat | **Keep the three knocks** on her door. Episode 4 has to open there. | E3-9.2 |
+| The gun on the nightstand | **Backed up by NeNe's own account.** In a 2009 Essence interview she said he laid a gun on the nightstand the first night she stayed at his house. Your VO places it on his birthday; both can be true. | E1 Scene 6 |
+
+**Still open (lower stakes):**
+1. **Where they met.** I used a club because of the dancing and the sweat.
+2. **The first hit.** I placed it in the side yard of the party.
+3. **Series title,** for the overlay on E1-1.4.
 
 ## Next steps
 
-1. Answer the open questions, then lock the bridge frames.
-2. Build the character reference sheets (Looks A, B and C; THE MAN in both eras; HIS MAMA; DEE).
-3. Turn each frame into a full image prompt and a video prompt, one per row of the shot tables.
-4. Record the VO from `vo-script.md`, then cut picture to the VO.
+1. Build the character reference sheets (Looks A, B and C; THE MAN in both eras; HIS MAMA; DEE).
+2. Turn each frame into a full image prompt and a video prompt, one per row of the shot tables.
+3. Record the VO from `vo-script.md`, then cut picture to the VO.
 
 ## Research sources
 
+- [NeNe and Lisa on surviving abuse (Essence, 2009)](https://www.essence.com/news/atl-housewives-lisa-and-nene-on-survivin)
 - [How to write a micro-drama (Bookishelf)](https://www.bookishelf.com/how-to-write-a-micro-drama/)
 - [The 9:16 cliffhanger (High On Films)](https://www.highonfilms.com/the-916-cliffhanger-how-vertical-microdramas-rewrote-serialized-melodrama/)
 - [Characteristics of vertical micro-dramas (Film Threat)](https://filmthreat.com/features/what-are-the-characteristics-of-vertical-micro-dramas-key-insights-on-length-and-format/)

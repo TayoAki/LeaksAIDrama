@@ -10,7 +10,7 @@ Legend: **VO** = narrator, your words verbatim · **O.S.** = off-screen · **✚
 ---
 
 ## Scene 1 — The Door Opens
-INT. KICKBACK – NIGHT (Freaknik, mid-1990s) · Look B · cold grade · **2 frames · 6 s**
+INT. KICKBACK – NIGHT (Freaknik, April 1995) · Look B · cold grade · **2 frames · 6 s**
 
 | # | Sec | Shot | Picture | VO / Dialogue | Sound |
 |---|---|---|---|---|---|
@@ -67,7 +67,7 @@ INT. THE MAN'S HOUSE – LIVING ROOM – NIGHT · Look B · cold grade
 | 5.9 | 2.5 | ECU | THE MAN's gun hand lowers until the gun touches the coffee table. | **VO:** "And baby, I must've been convincing." | Metal on glass |
 | 5.10 | 2 | ECU | THE MAN's hand turns the deadbolt back, and the door cracks open. | — | Clack. Night air. |
 
-> **Story gap to confirm:** your VO goes straight from "I must've been convincing" to "that officer's face." I bridged it with him unlocking the door and police lights already outside. Who called the police, and how she got out, should match the real account (see the open questions in the README).
+> **Decided:** he unlocks the door, and the police lights are already outside. The pilot never says who called the police.
 
 ## Scene 6 — The Officer
 EXT. THE MAN'S HOUSE – FRONT STEPS – NIGHT · Look B · red and blue light · **5 frames · 12.5 s**
@@ -99,7 +99,7 @@ INT. COUNTY JAIL – RELEASE – DAY · cold grade · **3 frames · 7 s**
 | 8.2 | 3 | MS | HIS MAMA waits in her church hat, purse clutched; THE MAN walks out, and she reaches up and straightens his collar. *(Echo of E1-5.3.)* | **VO:** "Then his mama got him out." | — |
 | 8.3 | 2 | CU, over MAMA's shoulder | THE MAN looks off toward the city, his jaw setting. | — | Low drone builds |
 
-## Scene 9 — Stinger (placeholder)
+## Scene 9 — Stinger
 INT. NENE'S APARTMENT – NIGHT · Look C · **3 frames · 6 s, plus a 4 s end card**
 
 | # | Sec | Shot | Picture | VO / Dialogue | Sound |
@@ -109,4 +109,4 @@ INT. NENE'S APARTMENT – NIGHT · Look C · **3 frames · 6 s, plus a 4 s end c
 | 9.3 | 1.5 | ECU | NENE's eyes snap open. | — | Hard cut to black |
 | — | 4 | Edit card (no generation) | "If you or someone you know is being abused, call 1-800-799-7233 or text START to 88788 (National Domestic Violence Hotline)." Then: "TO BE CONTINUED" | — | — |
 
-> **Placeholder:** the three knocks repeat the series' motif, but they show an event your VO doesn't state. Change this stinger to whatever really happened after he got out.
+> **Decided:** keep the three knocks. Use the same knock recording as E1-2.3 and E2-7.2. Episode 4 has to open at this door.

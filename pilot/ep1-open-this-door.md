@@ -10,12 +10,12 @@ Legend: **VO** = narrator (present-day NeNe), always your words, verbatim · **O
 ---
 
 ## Scene 1 — Freaknik, ATL
-EXT. PEACHTREE STREET – DAY (mid-1990s) · Look B · warm grade · **4 frames · 9 s**
+EXT. PEACHTREE STREET – DAY (April 1995) · Look B · warm grade · **4 frames · 9 s**
 
 | # | Sec | Shot | Picture | VO / Dialogue | Sound |
 |---|---|---|---|---|---|
-| 1.1 | 2.5 | CU, slow push-in, eye level | NENE (mid-20s) in the passenger seat of a convertible crawling through traffic, lowers her sunglasses with one finger and looks straight down the lens, half-smile. Bkg: Freaknik traffic, Atlanta skyline. | **VO:** "Everybody knows my name." | Car stereo bass, horns, crowd |
-| 1.2 | 2 | High-angle wide, slow tilt down (the tall frame stacks the street) | Bumper-to-bumper cars, students standing on roofs and hoods waving towels, sun flare over the skyline at the top of frame. | **VO:** "I'm THE Original Housewife." | Crowd swell, horns |
+| 1.1 | 2.5 | CU, slow push-in, eye level | NENE (27) in the passenger seat of a convertible crawling through traffic, lowers her sunglasses with one finger and looks straight down the lens, half-smile. Bkg: Freaknik traffic, Atlanta skyline. | **VO:** "Everybody knows my name." | Car stereo bass, horns, crowd |
+| 1.2 | 2 | High-angle wide, slow tilt down (the tall frame stacks the street) | Bumper-to-bumper cars, students standing on roofs and hoods waving towels, sun flare over the skyline at the top of frame. *Supertitle: "ATLANTA · FREAKNIK, 1995"* | **VO:** "I'm THE Original Housewife." | Crowd swell, horns |
 | 1.3 | 2 | MS, handheld | NENE and DEE stand up through the open top, dancing, hair whipping, DEE yelling at someone on the sidewalk. | **VO:** "I made TV history." | Music |
 | 1.4 | 2.5 | CU, locked-off | NENE throws her head back laughing, then points right at the lens, lips pursed, all attitude. *Series title overlay, lower third.* | **VO:** "And yes, I said what I said..." | Music hit |
 
@@ -38,11 +38,11 @@ INT. SMALL APARTMENT – NIGHT (same night) · Look B · warm grade, then cold a
 | 2.12 | 1.5 | MS, from inside the dark back bedroom | NENE slams the bedroom door and presses her back flat against it. | — | Door slam → **match cut** |
 
 ## Scene 3 — The First Dance
-INT. ATLANTA CLUB – NIGHT (late 1980s) · Look A · warm grade · **9 frames · 28.5 s**
+INT. ATLANTA CLUB – NIGHT (1988) · Look A · warm grade · **9 frames · 28.5 s**
 
 | # | Sec | Shot | Picture | VO / Dialogue | Sound |
 |---|---|---|---|---|---|
-| 3.1 | 4 | MS, backward tracking | **Match cut from the slammed door:** NENE (20) shoves open the club's double doors with two GIRLFRIENDS on her arms and struts into colored light. | **VO:** "I was twenty years old, in Atlanta with my girls." | Late-80s club track (original), crowd |
+| 3.1 | 4 | MS, backward tracking | **Match cut from the slammed door:** NENE (20) shoves open the club's double doors with two GIRLFRIENDS on her arms and struts into colored light. *Supertitle: "ATLANTA, 1988"* | **VO:** "I was twenty years old, in Atlanta with my girls." | Late-80s club track (original), crowd |
 | 3.2 | 5 | Slow tilt up, heels to face | NENE stops at a mirrored column, checks her reflection, smooths her dress, and approves. | **VO:** "And baby, I looked so good, I would've asked ME to dance." | Music |
 | 3.3 | 2.5 | MS | THE MAN steps off the dance floor and heads straight for NENE, tall and grinning, shirt clinging, sweat on his forehead. | **VO:** "My first thought? Hell no." | Music |
 | 3.4 | 2.5 | ECU | A bead of sweat slides down THE MAN's temple. *Frame it exactly like the peephole shot 2.8.* | **VO:** "Why is this man sweating like that?" | Music dips |
@@ -53,7 +53,7 @@ INT. ATLANTA CLUB – NIGHT (late 1980s) · Look A · warm grade · **9 frames �
 | 3.9 | 2.5 | ECU | THE MAN's big hand closes around NENE's hand and pulls her toward the floor. *(Reused in E2-1.2.)* | **VO:** "I wasn't acting then." | Music swells |
 
 ## Scene 4 — Falling
-MONTAGE – late 1980s · Look A · warm grade · **5 frames · 14.5 s**
+MONTAGE – 1988–89 · Look A · warm grade · **5 frames · 14.5 s**
 
 | # | Sec | Shot | Picture | VO / Dialogue | Sound |
 |---|---|---|---|---|---|
@@ -74,7 +74,7 @@ INT./EXT. HIS MAMA'S HOUSE – DAY · Look A · warm grade · **4 frames · 10.5
 | 5.4 | 3 | MS, following | NENE steps over the threshold, glancing back at THE MAN, beaming. | **VO:** "THAT'S what made us official." | Gospel on a radio inside |
 
 ## Scene 6 — His Birthday
-INT. THE MAN'S BEDROOM – NIGHT (late 1980s) · Look A · warm grade sliding to cold · **11 frames · 31 s**
+INT. THE MAN'S BEDROOM – NIGHT (1988–89) · Look A · warm grade sliding to cold · **11 frames · 31 s**
 
 | # | Sec | Shot | Picture | VO / Dialogue | Sound |
 |---|---|---|---|---|---|
