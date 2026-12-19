@@ -12,7 +12,7 @@ Checked on Dec 19, 2026 against the advice we gathered: the AI filmmaking expert
 |---|---|---|---|
 | 1 | Lock the script and record a scratch VO **with a human voice** | Your VO is locked word for word, and the added on-camera lines are drafted. But the scratch VO is a **computer voice**, and one Episode 1 story question is still open: where they really met (the club scenes, beats 6–7, rest on my guess). | **Partly done** |
 | 2 | **Lock the cast:** approved reference images for every character, including the licensed NeNe reference, before rendering | The only references are **stand-ins for the 1995 looks** (NeNe, THE MAN, Dee, the apartment, his house, the gun). Episode 1 also needs **NeNe at 20, THE MAN at 26, his mama, and present-day NeNe**, and none of those exist. No licensed NeNe reference. | **Not done** |
-| 3 | Build an **animatic** from stills timed to the VO, with sound, and fix the story there | Built, and given a notes pass on Dec 19: now 2:32, 57 shots. Still to come: your own notes after watching, and a re-cut once a human VO is recorded. | **Done (notes pass 1)** |
+| 3 | Build an **animatic** from stills timed to the VO, with sound, and fix the story there | Built, given a notes pass and a cohesion pass on Dec 19 (continuous sound, temp score, consistent characters, year cards, the narrator returning): now 2:26, 59 shots. Still to come: your notes, and a re-cut once a human VO is recorded. | **Done (2 passes)** |
 | 4 | Decide what to **film or record for real** and what to generate | Not decided. Episode 1 opens on the present-day confessional, which only works with NeNe's own face and voice, or a performer, and her consent. | **Not done** |
 | 5 | **Render** with 3–5 takes per shot, a quality check on emotional beats, and more than one model for faces | Five test clips rendered ($2.72), but in the **old v1 format** (one long camera move between two images). The render script can't yet make v2's clips (reference images plus cuts inside a clip), and Sand AI's reference-mode request format isn't verified. No second model tested. | **Too early (done out of order)** |
 | 6 | Edit, mix and grade, then show to real viewers | Not started | Not yet |
@@ -68,5 +68,6 @@ Runtime grew from 2:21 to 2:32, still inside the 1–3 minute range.
 | Test reference images and keyframes (v1 format) | $2.23 |
 | MAGI-2 test renders (v1 format) | $2.72 |
 | Animatic storyboard frames (incl. notes pass) | $2.21 |
+| Cohesion pass: 7 character sheets + 3 redos, 42 redrawn frames, 4 temp score cues | $2.48 |
 | Scratch voices, editing tools | $0 (local) |
-| **Total** | **$7.16** |
+| **Total** | **$9.64** |

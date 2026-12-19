@@ -1,14 +1,14 @@
 # Episode 1 Animatic
 
-**Watch:** [`ep1-animatic.mp4`](ep1-animatic.mp4) (2:32, 57 shots, 9:16; after the Dec 19 notes pass). **Timing sheet:** [`ep1-timing.md`](ep1-timing.md). **Shot list:** [`ep1-shots.json`](ep1-shots.json).
+**Watch:** [`ep1-animatic.mp4`](ep1-animatic.mp4) (2:26, 59 shots, 9:16; after the Dec 19 cohesion pass). **Timing sheet:** [`ep1-timing.md`](ep1-timing.md). **Shot list:** [`ep1-shots.json`](ep1-shots.json).
 
 A storyboard animatic of Episode 1 in format v2 ([`../format-v2.md`](../format-v2.md)): pencil sketches cut to the VO, with captions, the knocks, and simple camera moves. It's for judging **story, rhythm and coverage** before any money goes into video. It's not a look test.
 
-- **Every shot is timed to its line**, so the cut runs at the speed of the narration. The average is 2.7 s per shot, against 8–20 s glides in format v1.
+- **Every shot is timed to its line**, so the cut runs at the speed of the narration. The average is 2.5 s per shot, against 8–20 s glides in format v1.
 - **Labels:** the top-left shows the shot, its size and mode. Blue **NOW** marks the present-day confessional; gold **BREAK** marks young NeNe turning to camera. Narration captions are in italics; dialogue is labeled with the speaker.
 - **The voice is a temporary computer voice** (the open-source Piper engine, stock voices, nobody imitated). It's there for timing only. The experts' first rule is a real human voice, so replace it (below).
 - **Sketches are stand-ins:** generic drawn characters, not anyone's likeness. The 54 drawings, including redraws, cost $2.21.
-- **No music yet, on purpose.** Cut it dry first, then add music where it helps.
+- **Temporary score:** four original instrumentals made with Google's Lyria model through OpenRouter, described by mood and era only, with no artist names and no existing songs ([`music/`](music)). They're placeholders; the real episode needs a composer or licensed music.
 
 ## Notes pass (Dec 19)
 
@@ -19,6 +19,20 @@ Changes from the first cut, all from [`../ep1-process-check.md`](../ep1-process-
 - **The birthday scene plays between them:** he glances back, unbothered, with the gun lying on the nightstand (10.2b), and her smile (10.3) answers his.
 - **No medium shot over 4 s:** 3.2, 8.1 and 10.4 are split at a natural pause in the line, with a new angle: the static-filled TV (3.2b), the gear shift (8.1b), her eyes over the covers (10.4b). Your words are unchanged.
 - **Medium close-up is the default face shot.** Full close-ups are kept for the five peaks: 4.4, 5.5, 7.6, 10.5, 11.1.
+
+## Cohesion pass (Dec 19)
+
+The first two cuts felt like a slideshow. These were the causes and the fixes:
+
+| Problem | Fix |
+|---|---|
+| **Nearly half the runtime was dead silence** (73.5 s in 48 gaps): every line was its own clip, padded with silence at every cut, and nothing played underneath | One continuous soundtrack: the narration flows across cuts, the score plays underneath and ducks under every voice, and a faint room tone runs the whole way. What's left is **10.9 s in 8 deliberate silences** (after the knocks, after the lamp click, the hold after the gun line, the end). Loudness is −16 LUFS. |
+| **Characters changed face from shot to shot**, and the drawing style kept shifting | A pencil model sheet per character ([`ep1/sheets/`](ep1/sheets)), attached to every frame that character appears in; 41 frames redrawn from the sheets. Every frame is graded to one grayscale paper look with light grain. |
+| **No sense of when we are** across 1995 → today → 1995 → 1988 → 1995 | Year cards: TODAY, ATLANTA · FREAKNIK, 1995, ATLANTA, 1988, and FREAKNIK NIGHT, 1995 on the flash-forward, so the ending ties back to the kickback. |
+| **The narrator appeared once, then vanished** | Present-day NeNe returns to bridge the jump to 1988 ("I was twenty years old…", 6.0) and for the aside "Now, meeting his mama?" (9.0). Same words, now said on camera. |
+| **No glue between scenes** | Score cues carry each era: dread for the threat, a mid-90s groove that cuts dead at the knock, a late-80s slow jam for falling in love, a fragile piano for the birthday that stops at the lamp click. |
+
+Shot 10.11 (the gun aimed at her) keeps its earlier drawing: the image model refused to redraw it from the sheets.
 
 ## What to watch for
 
@@ -37,7 +51,7 @@ python3 pilot/tools/build_animatic.py 1 --step cut
 
 | File | Who | Line |
 |---|---|---|
-| `1.1-1.wav` | Narrator | Everybody knows my name. I'm THE Original Housewife. I made TV history. |
+| `1.1-1.wav` | Narrator (on camera, NOW) | Everybody knows my name. I'm THE Original Housewife. I made TV history. |
 | `2.2-1.wav` | NeNe, to camera | And yes, I said what I said... |
 | `3.2-1.wav` | Narrator | but funny enough, my first acting job |
 | `3.2b-1.wav` | Narrator | had nothing to do with television, |
@@ -45,7 +59,7 @@ python3 pilot/tools/build_animatic.py 1 --step cut
 | `4.2-1.wav` | The Man (off-screen) | Open this door. |
 | `4.4-1.wav` | Narrator | There was a time I couldn't wait for that man to walk through the door. |
 | `5.5-1.wav` | Nene | Don't open that door! |
-| `6.1-1.wav` | Narrator | I was twenty years old, in Atlanta with my girls. |
+| `6.0-1.wav` | Narrator (on camera, NOW) | I was twenty years old, in Atlanta with my girls. |
 | `6.2-1.wav` | Narrator | And baby, I looked so good, I would've asked ME to dance. |
 | `7.1-1.wav` | Narrator | My first thought? Hell no. |
 | `7.2-1.wav` | Narrator | Why is this man sweating like that? |
@@ -60,7 +74,7 @@ python3 pilot/tools/build_animatic.py 1 --step cut
 | `8.3-1.wav` | Narrator | and a man who made me laugh. |
 | `8.4-1.wav` | Narrator | Oo and when he looked at me, I felt like the only woman in Atlanta. |
 | `8.5-1.wav` | Narrator | Honey, I was in love. |
-| `9.1-1.wav` | Narrator | Now, meeting his mama? |
+| `9.0-1.wav` | Narrator (on camera, NOW) | Now, meeting his mama? |
 | `9.3-1.wav` | His Mama | Well. Come on in, then. |
 | `9.4-1.wav` | Narrator | THAT'S what made us official. |
 | `10.2-1.wav` | Narrator | He put that gun down like it was just another piece of jewelry. |

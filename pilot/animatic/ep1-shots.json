@@ -3,10 +3,10 @@
  "title": "Open This Door",
  "format": "v2 (beats built from cuts; NOW = present-day confessional; BREAK = young NeNe turns to camera)",
  "characters": {
-  "NENE_NOW": "a glamorous middle-aged Black woman in an elegant dress",
+  "NENE_NOW": "a glamorous middle-aged Black woman with warm brown skin, short styled hair and an elegant dress",
   "NENE_95": "a young Black woman (27) with a short finger-waved pixie cut, white crop top, denim shorts and a windbreaker tied at her waist",
-  "NENE_88": "a young Black woman (20) with a glossy asymmetrical bob, big hoop earrings and a fitted dress",
-  "MAN_88": "a tall broad Black man (26) with a high-top fade and a thick gold chain",
+  "NENE_88": "a young Black woman (20) with warm brown skin, a glossy dark asymmetrical bob, big hoop earrings and a fitted dress",
+  "MAN_88": "a tall broad Black man (26) with a high-top fade, a thick gold chain and a short-sleeve patterned shirt",
   "MAN_95": "a tall broad Black man (33) with a short goatee in a black button-up shirt",
   "DEE": "a young Black woman with box braids and a color-block windbreaker",
   "MAMA": "an older Black woman in a floral church dress and pearl earrings"
@@ -55,7 +55,8 @@
        "type": "vo",
        "text": "Everybody knows my name. I'm THE Original Housewife. I made TV history."
       }
-     ]
+     ],
+     "title": "TODAY"
     }
    ]
   },
@@ -69,7 +70,8 @@
      "size": "WIDE",
      "move": "tilt_d",
      "dur": 2.0,
-     "sketch": "high-angle wide view of a city street jammed bumper to bumper with 1990s cars, young people standing on car roofs waving towels, city skyline at the top"
+     "sketch": "high-angle wide view of a city street jammed bumper to bumper with 1990s cars, young people standing on car roofs waving towels, city skyline at the top",
+     "title": "ATLANTA · FREAKNIK, 1995"
     },
     {
      "id": "2.2",
@@ -274,17 +276,28 @@
    "title": "Atlanta, 1988",
    "shots": [
     {
-     "id": "6.1",
-     "mode": "PAST",
-     "size": "MS",
-     "move": "pull",
-     "sketch": "nightclub double doors bursting open as NENE_88 and two girlfriends strut in arm in arm, neon haze",
+     "id": "6.0",
+     "mode": "NOW",
+     "size": "MCU",
+     "move": "push",
+     "sketch": "NENE_NOW in the same confessional armchair, leaning forward with a knowing smile, starting to tell a story",
      "audio": [
       {
        "type": "vo",
        "text": "I was twenty years old, in Atlanta with my girls."
       }
-     ]
+     ],
+     "note": "The narrator bridges the jump back to 1988."
+    },
+    {
+     "id": "6.1",
+     "mode": "PAST",
+     "size": "MS",
+     "move": "pull",
+     "sketch": "nightclub double doors bursting open as NENE_88 and two girlfriends strut in arm in arm, neon haze",
+     "dur": 2.0,
+     "note": "Club doors burst open on the music hit.",
+     "title": "ATLANTA, 1988"
     },
     {
      "id": "6.2",
@@ -488,17 +501,26 @@
    "title": "His mama",
    "shots": [
     {
-     "id": "9.1",
-     "mode": "PAST",
-     "size": "MS",
+     "id": "9.0",
+     "mode": "NOW",
+     "size": "MCU",
      "move": "static",
-     "sketch": "from inside a house: a screen door opening on NENE_88 holding a foil-covered dish, MAN_88 beside her",
+     "frame": "1.1",
      "audio": [
       {
        "type": "vo",
        "text": "Now, meeting his mama?"
       }
-     ]
+     ],
+     "note": "A comic aside from the confessional."
+    },
+    {
+     "id": "9.1",
+     "mode": "PAST",
+     "size": "MS",
+     "move": "static",
+     "sketch": "from inside a house: a screen door opening on NENE_88 holding a foil-covered dish, MAN_88 beside her",
+     "dur": 1.6
     },
     {
      "id": "9.2",
@@ -721,7 +743,8 @@
        "type": "vo",
        "text": "And there I was… giving the performance of my life."
       }
-     ]
+     ],
+     "title": "FREAKNIK NIGHT, 1995"
     },
     {
      "id": "11.2",
@@ -771,5 +794,73 @@
    ]
   }
  ],
- "notes_pass": "Dec 19, 2026: cold open, opening card, silent hold after the gun line, an on-camera exchange in the birthday scene, three long medium shots split, medium close-up as the default face shot (close-ups kept for 4.4, 5.5, 7.6, 10.5, 11.1)."
+ "notes_pass": "Dec 19, 2026: cold open, opening card, silent hold after the gun line, an on-camera exchange in the birthday scene, three long medium shots split, medium close-up as the default face shot (close-ups kept for 4.4, 5.5, 7.6, 10.5, 11.1).",
+ "music": [
+  {
+   "file": "music/dread.mp3",
+   "from": "0.1",
+   "to": "0.2",
+   "gain_db": -9,
+   "fade_in": 0.05,
+   "fade_out": 0.8,
+   "why": "Cold open: the threat"
+  },
+  {
+   "file": "music/groove95.mp3",
+   "from": "1.1",
+   "to": "3.3",
+   "gain_db": -14,
+   "fade_in": 0.4,
+   "fade_out": 0.02,
+   "why": "Freaknik and the party; cuts dead at the knock"
+  },
+  {
+   "file": "music/dread.mp3",
+   "offset": 20,
+   "from": "4.4",
+   "to": "5.7",
+   "gain_db": -17,
+   "fade_in": 1.5,
+   "fade_out": 0.02,
+   "why": "Dread under the peephole; stops on the slam"
+  },
+  {
+   "file": "music/romance88.mp3",
+   "from": "6.1",
+   "to": "9.4",
+   "gain_db": -14,
+   "fade_in": 0.05,
+   "fade_out": 1.2,
+   "why": "1988: the club, falling in love, his mama"
+  },
+  {
+   "file": "music/piano.mp3",
+   "from": "10.1",
+   "to": "10.6",
+   "gain_db": -15,
+   "fade_in": 1.0,
+   "fade_out": 0.02,
+   "why": "The birthday turns; stops at the lamp click"
+  },
+  {
+   "file": "music/dread.mp3",
+   "offset": 35,
+   "from": "10.8",
+   "to": "10.10",
+   "gain_db": -17,
+   "fade_in": 0.8,
+   "fade_out": 0.02,
+   "why": "The gun in the dark; then silence after 'It was pointed at me.'"
+  },
+  {
+   "file": "music/dread.mp3",
+   "from": "11.1",
+   "to": "11.4",
+   "gain_db": -14,
+   "fade_in": 0.6,
+   "fade_out": 0.05,
+   "why": "The flash-forward; cuts on 'door'"
+  }
+ ],
+ "score_note": "Temp score only: four original instrumentals generated with Google's Lyria model through OpenRouter, prompted by mood and era, with no artist names or existing songs. Replace with a composer or licensed music for the real episode."
 }
