@@ -13,6 +13,34 @@
  },
  "beats": [
   {
+   "n": 0,
+   "title": "Cold open",
+   "shots": [
+    {
+     "id": "0.1",
+     "mode": "PAST",
+     "size": "POV",
+     "move": "push",
+     "dur": 1.6,
+     "frame": "5.3",
+     "note": "Hook in the first 2 s: the gun at the peephole, with the knocks. Reuses frame 5.3.",
+     "audio": [
+      {
+       "type": "sfx",
+       "name": "knock3"
+      }
+     ]
+    },
+    {
+     "id": "0.2",
+     "mode": "CARD",
+     "dur": 3.0,
+     "card": "This is my story, the way I lived it.\nSome names and details have been changed.",
+     "note": "Draft wording for NeNe to rewrite. Doubles as the legal note for a dramatization."
+    }
+   ]
+  },
+  {
    "n": 1,
    "title": "Confessional",
    "shots": [
@@ -46,7 +74,7 @@
     {
      "id": "2.2",
      "mode": "BREAK",
-     "size": "CU",
+     "size": "MCU",
      "move": "push",
      "sketch": "NENE_95 in the passenger seat of a convertible, lowering small sunglasses with one finger and looking straight into the lens with a sly half-smile",
      "audio": [
@@ -79,14 +107,27 @@
      "audio": [
       {
        "type": "vo",
-       "text": "but funny enough, my first acting job had nothing to do with television,"
+       "text": "but funny enough, my first acting job"
+      }
+     ]
+    },
+    {
+     "id": "3.2b",
+     "mode": "PAST",
+     "size": "ECU",
+     "move": "push",
+     "sketch": "a boxy 1990s CRT television in the corner of the party, its screen showing only static, red plastic cups on top of it",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "had nothing to do with television,"
       }
      ]
     },
     {
      "id": "3.3",
      "mode": "PAST",
-     "size": "CU",
+     "size": "MCU",
      "move": "push",
      "sketch": "NENE_95 mid-dance, eyes closed, completely free",
      "audio": [
@@ -248,7 +289,7 @@
     {
      "id": "6.2",
      "mode": "PAST",
-     "size": "CU",
+     "size": "MCU",
      "move": "tilt_u",
      "sketch": "NENE_88 checking her reflection in a mirrored column, satisfied smile",
      "audio": [
@@ -306,7 +347,7 @@
     {
      "id": "7.4",
      "mode": "PAST",
-     "size": "CU",
+     "size": "MCU",
      "move": "static",
      "sketch": "MAN_88 leaning down to speak into NENE_88's ear over the music",
      "audio": [
@@ -320,7 +361,7 @@
     {
      "id": "7.5",
      "mode": "PAST",
-     "size": "CU",
+     "size": "MCU",
      "move": "static",
      "sketch": "NENE_88 biting her lip and rolling her eyes, fighting a smile",
      "audio": [
@@ -371,14 +412,27 @@
      "audio": [
       {
        "type": "vo",
-       "text": "He was my first serious boyfriend. A fast car,"
+       "text": "He was my first serious boyfriend."
+      }
+     ]
+    },
+    {
+     "id": "8.1b",
+     "mode": "PAST",
+     "size": "ECU",
+     "move": "shake",
+     "sketch": "a man's hand slamming the gear shift of a late-1980s sports coupe, streetlights streaking past the window",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "A fast car,"
       }
      ]
     },
     {
      "id": "8.2",
      "mode": "PAST",
-     "size": "CU",
+     "size": "MS",
      "move": "static",
      "sketch": "inside a parked car at night: MAN_88, wearing a short-sleeve shirt, holds a fried chicken drumstick out toward NENE_88 in the passenger seat; she laughs and swats his hand away, a paper box of chicken on her lap",
      "audio": [
@@ -391,7 +445,7 @@
     {
      "id": "8.3",
      "mode": "PAST",
-     "size": "CU",
+     "size": "MCU",
      "move": "static",
      "sketch": "NENE_88 laughing so hard she covers her mouth",
      "audio": [
@@ -404,7 +458,7 @@
     {
      "id": "8.4",
      "mode": "PAST",
-     "size": "CU",
+     "size": "MCU",
      "move": "push",
      "sketch": "MAN_88 on the hood of a car at a night lookout, gazing at her, city lights behind him",
      "audio": [
@@ -417,7 +471,7 @@
     {
      "id": "8.5",
      "mode": "PAST",
-     "size": "CU",
+     "size": "MCU",
      "move": "static",
      "sketch": "NENE_88 with her chin in her hand, dreamy",
      "audio": [
@@ -449,7 +503,7 @@
     {
      "id": "9.2",
      "mode": "PAST",
-     "size": "CU",
+     "size": "MCU",
      "move": "tilt_d",
      "dur": 1.5,
      "sketch": "MAMA looking the young woman up and down, unimpressed"
@@ -509,9 +563,18 @@
      ]
     },
     {
+     "id": "10.2b",
+     "mode": "PAST",
+     "size": "MCU",
+     "move": "static",
+     "dur": 1.8,
+     "sketch": "MAN_88 standing at a bedside nightstand, glancing back over his shoulder toward camera with an easy, unbothered smile; both his hands are empty and away from the nightstand, where a pistol lies flat beside his gold watch. Nobody is holding or aiming the pistol.",
+     "note": "He catches her looking at the gun. Her smile in 10.3 now answers his."
+    },
+    {
      "id": "10.3",
      "mode": "PAST",
-     "size": "CU",
+     "size": "MCU",
      "move": "static",
      "sketch": "NENE_88 on the edge of the bed, switching on a careful smile",
      "audio": [
@@ -530,7 +593,20 @@
      "audio": [
       {
        "type": "vo",
-       "text": "I got into bed. I pretended everything was fine."
+       "text": "I got into bed."
+      }
+     ]
+    },
+    {
+     "id": "10.4b",
+     "mode": "PAST",
+     "size": "MCU",
+     "move": "push",
+     "sketch": "NENE_88 lying under the covers pulled to her chin, eyes wide open, fixed on the nightstand",
+     "audio": [
+      {
+       "type": "vo",
+       "text": "I pretended everything was fine."
       }
      ]
     },
@@ -577,7 +653,7 @@
     {
      "id": "10.8",
      "mode": "PAST",
-     "size": "CU",
+     "size": "MCU",
      "move": "static",
      "sketch": "NENE_88 in the dark, a single blade of streetlight across her eyes, squeezing them shut like making a birthday wish",
      "audio": [
@@ -624,7 +700,9 @@
        "type": "vo",
        "text": "It was pointed at me."
       }
-     ]
+     ],
+     "hold": 1.5,
+     "note": "1.5 s silent hold before the flash-forward."
     }
    ]
   },
@@ -692,5 +770,6 @@
     }
    ]
   }
- ]
+ ],
+ "notes_pass": "Dec 19, 2026: cold open, opening card, silent hold after the gun line, an on-camera exchange in the birthday scene, three long medium shots split, medium close-up as the default face shot (close-ups kept for 4.4, 5.5, 7.6, 10.5, 11.1)."
 }

@@ -12,7 +12,7 @@ Checked on Dec 19, 2026 against the advice we gathered: the AI filmmaking expert
 |---|---|---|---|
 | 1 | Lock the script and record a scratch VO **with a human voice** | Your VO is locked word for word, and the added on-camera lines are drafted. But the scratch VO is a **computer voice**, and one Episode 1 story question is still open: where they really met (the club scenes, beats 6–7, rest on my guess). | **Partly done** |
 | 2 | **Lock the cast:** approved reference images for every character, including the licensed NeNe reference, before rendering | The only references are **stand-ins for the 1995 looks** (NeNe, THE MAN, Dee, the apartment, his house, the gun). Episode 1 also needs **NeNe at 20, THE MAN at 26, his mama, and present-day NeNe**, and none of those exist. No licensed NeNe reference. | **Not done** |
-| 3 | Build an **animatic** from stills timed to the VO, with sound, and fix the story there | Built: 2:21, 51 shots, timed to the VO, with captions and the knocks. It hasn't had a notes pass or a revision yet. | **Done (first cut)** |
+| 3 | Build an **animatic** from stills timed to the VO, with sound, and fix the story there | Built, and given a notes pass on Dec 19: now 2:32, 57 shots. Still to come: your own notes after watching, and a re-cut once a human VO is recorded. | **Done (notes pass 1)** |
 | 4 | Decide what to **film or record for real** and what to generate | Not decided. Episode 1 opens on the present-day confessional, which only works with NeNe's own face and voice, or a performer, and her consent. | **Not done** |
 | 5 | **Render** with 3–5 takes per shot, a quality check on emotional beats, and more than one model for faces | Five test clips rendered ($2.72), but in the **old v1 format** (one long camera move between two images). The render script can't yet make v2's clips (reference images plus cuts inside a clip), and Sand AI's reference-mode request format isn't verified. No second model tested. | **Too early (done out of order)** |
 | 6 | Edit, mix and grade, then show to real viewers | Not started | Not yet |
@@ -37,11 +37,25 @@ Checked on Dec 19, 2026 against the advice we gathered: the AI filmmaking expert
 | Cut it dry first, then add music (*I, Tonya*) | No music; the signature knock is in | ✓ |
 | One source of truth | **Episode 1 exists twice:** the v1 script and prompts (16 long frames) and the v2 animatic (50 shots). v2 was never formally adopted. | ⚠ Decide, and retire the other |
 
+## Notes pass 1, done (Dec 19)
+
+| Gap | Fix | Result |
+|---|---|---|
+| Conflict arrives late | 1.6 s cold open on the gun at the peephole, with the knocks | Gun on screen at 0:00. The confessional starts at 0:04.6; the full knock sequence comes at 0:27 |
+| No silence after violence | 1.5 s silent hold after "It was pointed at me." | Measured silent (−91 dB) |
+| The birthday scene is narrated montage | An on-camera exchange: he catches her looking, smiles, and she smiles back (10.2b → 10.3) | The scene is still the longest beat (35 s) and mostly narrated; it's better, but watch it closely |
+| Medium shots over 4 s | 3.2, 8.1 and 10.4 split at a natural pause, with new angles | None left |
+| Close-up as the default face shot | Medium close-up is now the default; close-ups only at the 5 peaks | ✓ |
+| No opening card | Added after the cold open (draft wording) | Decide whether it stays there or moves to the end |
+| Beats don't map onto 8–20 s renders | Not part of this pass (that's step 6) | Still open |
+
+Runtime grew from 2:21 to 2:32, still inside the 1–3 minute range.
+
 ## What to do next, in order
 
 1. **Decide on NeNe's participation**, and get her consent if she's in. Episode 1's first shot (the confessional), the whole likeness and the voice all depend on it. If she isn't in, cast a performer for the voice and the confessional, or make the opening voice-over only.
 2. **Record a human scratch VO** of the 37 lines. A phone is fine; the file names are in [`animatic/README.md`](animatic/README.md). The cut re-times itself.
-3. **Give the animatic a notes pass**, free and in the animatic: test a 2-second cold open on the door or gun; add a 1–2 s silent hold after "It was pointed at me."; give the birthday scene one on-camera moment; tighten 3.2, 8.1 and 10.4; make medium close-up the default face size; add the opening card. Then watch it again.
+3. ~~Give the animatic a notes pass~~ **Done Dec 19** (above). Next: **watch it and give your own notes**, then re-cut once the human VO is in.
 4. **Adopt v2 for Episode 1**, rewrite `ep1-open-this-door.md` from the shot list, and retire the v1 Episode 1 prompts.
 5. **Lock the cast:** reference images for every Episode 1 look: NeNe now, at 20 and at 27; THE MAN at 26 and 33; his mama; Dee. Use the licensed NeNe reference, and check that THE MAN's invented face doesn't resemble a real person.
 6. **Map the 50 shots onto 8–20 s renders** of 2–5 shots each, one location per render. Then update the render script for reference mode and in-clip cuts, verify Sand AI's request format, and test one face shot on a second model.
@@ -53,6 +67,6 @@ Checked on Dec 19, 2026 against the advice we gathered: the AI filmmaking expert
 |---|---|
 | Test reference images and keyframes (v1 format) | $2.23 |
 | MAGI-2 test renders (v1 format) | $2.72 |
-| Animatic storyboard frames | $2.02 |
+| Animatic storyboard frames (incl. notes pass) | $2.21 |
 | Scratch voices, editing tools | $0 (local) |
-| **Total** | **$6.97** |
+| **Total** | **$7.16** |

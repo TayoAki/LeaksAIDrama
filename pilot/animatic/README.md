@@ -1,14 +1,24 @@
 # Episode 1 Animatic
 
-**Watch:** [`ep1-animatic.mp4`](ep1-animatic.mp4) (2:21, 51 shots, 9:16). **Timing sheet:** [`ep1-timing.md`](ep1-timing.md). **Shot list:** [`ep1-shots.json`](ep1-shots.json).
+**Watch:** [`ep1-animatic.mp4`](ep1-animatic.mp4) (2:32, 57 shots, 9:16; after the Dec 19 notes pass). **Timing sheet:** [`ep1-timing.md`](ep1-timing.md). **Shot list:** [`ep1-shots.json`](ep1-shots.json).
 
 A storyboard animatic of Episode 1 in format v2 ([`../format-v2.md`](../format-v2.md)): pencil sketches cut to the VO, with captions, the knocks, and simple camera moves. It's for judging **story, rhythm and coverage** before any money goes into video. It's not a look test.
 
-- **Every shot is timed to its line**, so the cut runs at the speed of the narration. The average is 2.8 s per shot, against 8–20 s glides in format v1.
+- **Every shot is timed to its line**, so the cut runs at the speed of the narration. The average is 2.7 s per shot, against 8–20 s glides in format v1.
 - **Labels:** the top-left shows the shot, its size and mode. Blue **NOW** marks the present-day confessional; gold **BREAK** marks young NeNe turning to camera. Narration captions are in italics; dialogue is labeled with the speaker.
 - **The voice is a temporary computer voice** (the open-source Piper engine, stock voices, nobody imitated). It's there for timing only. The experts' first rule is a real human voice, so replace it (below).
-- **Sketches are stand-ins:** generic drawn characters, not anyone's likeness. 50 frames cost $2.02.
+- **Sketches are stand-ins:** generic drawn characters, not anyone's likeness. The 54 drawings, including redraws, cost $2.21.
 - **No music yet, on purpose.** Cut it dry first, then add music where it helps.
+
+## Notes pass (Dec 19)
+
+Changes from the first cut, all from [`../ep1-process-check.md`](../ep1-process-check.md):
+- **Cold open:** 1.6 s of him at the peephole with the gun, with the knocks, so the episode hooks at 0:00.
+- **Opening card** in NeNe's voice (draft wording for her to rewrite), right after the cold open.
+- **A 1.5 s silent hold** after "It was pointed at me."
+- **The birthday scene plays between them:** he glances back, unbothered, with the gun lying on the nightstand (10.2b), and her smile (10.3) answers his.
+- **No medium shot over 4 s:** 3.2, 8.1 and 10.4 are split at a natural pause in the line, with a new angle: the static-filled TV (3.2b), the gear shift (8.1b), her eyes over the covers (10.4b). Your words are unchanged.
+- **Medium close-up is the default face shot.** Full close-ups are kept for the five peaks: 4.4, 5.5, 7.6, 10.5, 11.1.
 
 ## What to watch for
 
@@ -29,7 +39,8 @@ python3 pilot/tools/build_animatic.py 1 --step cut
 |---|---|---|
 | `1.1-1.wav` | Narrator | Everybody knows my name. I'm THE Original Housewife. I made TV history. |
 | `2.2-1.wav` | NeNe, to camera | And yes, I said what I said... |
-| `3.2-1.wav` | Narrator | but funny enough, my first acting job had nothing to do with television, |
+| `3.2-1.wav` | Narrator | but funny enough, my first acting job |
+| `3.2b-1.wav` | Narrator | had nothing to do with television, |
 | `3.3-1.wav` | Narrator | it was pretending the man I loved wasn't hurting me… |
 | `4.2-1.wav` | The Man (off-screen) | Open this door. |
 | `4.4-1.wav` | Narrator | There was a time I couldn't wait for that man to walk through the door. |
@@ -43,7 +54,8 @@ python3 pilot/tools/build_animatic.py 1 --step cut
 | `7.5-1.wav` | Narrator | and that voice? Honey. |
 | `7.6-1.wav` | Narrator | That smile right there? |
 | `7.7-1.wav` | Narrator | I wasn't acting then. |
-| `8.1-1.wav` | Narrator | He was my first serious boyfriend. A fast car, |
+| `8.1-1.wav` | Narrator | He was my first serious boyfriend. |
+| `8.1b-1.wav` | Narrator | A fast car, |
 | `8.2-1.wav` | Narrator | some fried chicken, |
 | `8.3-1.wav` | Narrator | and a man who made me laugh. |
 | `8.4-1.wav` | Narrator | Oo and when he looked at me, I felt like the only woman in Atlanta. |
@@ -53,7 +65,8 @@ python3 pilot/tools/build_animatic.py 1 --step cut
 | `9.4-1.wav` | Narrator | THAT'S what made us official. |
 | `10.2-1.wav` | Narrator | He put that gun down like it was just another piece of jewelry. |
 | `10.3-1.wav` | Narrator | I smiled. |
-| `10.4-1.wav` | Narrator | I got into bed. I pretended everything was fine. |
+| `10.4-1.wav` | Narrator | I got into bed. |
+| `10.4b-1.wav` | Narrator | I pretended everything was fine. |
 | `10.5-1.wav` | NeNe, to camera | Come to think of it… that might've been my first audition. |
 | `10.6-1.wav` | Narrator | It was his birthday. |
 | `10.8-1.wav` | Narrator | But when those lights went out, I was the one making a wish. |

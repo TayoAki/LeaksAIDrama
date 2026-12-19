@@ -120,12 +120,14 @@ def step_audio(ep, shots):
     for shot in shots:
         for i, item in enumerate(a for a in shot.get("audio", []) if a["type"] != "sfx"):
             out = folder / f"{shot['id']}-{i + 1}.wav"
-            if out.exists():
-                continue
+            said = out.with_suffix(".txt")
+            if out.exists() and said.exists() and said.read_text(encoding="utf-8") == item["text"]:
+                continue  # already recorded with this exact text
             model, length = VOICES[speaker(item)]
             subprocess.run([py, "-m", "piper", "-m", str(voices / f"{model}.onnx"), "--length-scale", str(length),
                             "-f", str(out)], input=tts_text(item["text"]).encode(), check=True,
                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            said.write_text(item["text"], encoding="utf-8")
             made += 1
     print(f"audio: {made} line(s) made in {folder}")
 
@@ -172,7 +174,7 @@ def step_frames(ep, spec, shots, only=None):
     model = os.environ.get("ANIMATIC_IMAGE_MODEL", "google/gemini-2.5-flash-image")
     folder = ANIM / f"ep{ep}" / "frames"
     folder.mkdir(parents=True, exist_ok=True)
-    todo = [s for s in shots if s["mode"] != "CARD" and (only is None or s["id"] in only)
+    todo = [s for s in shots if s["mode"] != "CARD" and "frame" not in s and (only is None or s["id"] in only)
             and (only is not None or not (folder / f"{s['id']}.jpg").exists())]
     total = 0
     with ThreadPoolExecutor(5) as pool:
@@ -225,11 +227,15 @@ def render_shot(ep, shot, plan, work):
     texts = []
     if shot["mode"] == "CARD":
         vin = ["-f", "lavfi", "-i", f"color=c=black:s={W}x{H}:r={FPS}:d={dur}"]
-        vf = (f"drawtext=fontfile={FONT_BOLD}:text='{esc(shot['card'])}':fontcolor=white:fontsize=72:"
+        lines = [l for para in shot["card"].split("\n") for l in (textwrap.wrap(para, 24) or [""])]
+        tf = work / f"{sid}-card.txt"
+        tf.write_text("\n".join(lines), encoding="utf-8")
+        size = 72 if len(shot["card"]) < 20 else 52
+        vf = (f"drawtext=fontfile={FONT_BOLD}:textfile='{tf}':fontcolor=white:fontsize={size}:line_spacing=18:"
               f"x=(w-text_w)/2:y=(h-text_h)/2")
     else:
         z, x, y = move_expr(shot.get("move"), n, shot.get("size"))
-        vin = ["-i", str(ANIM / f"ep{ep}" / "frames" / f"{sid}.jpg")]
+        vin = ["-i", str(ANIM / f"ep{ep}" / "frames" / f"{shot.get('frame', sid)}.jpg")]
         vf = f"scale={W * 2}:{H * 2},zoompan=z='{z}':x='{x}':y='{y}':d={n}:s={W}x{H}:fps={FPS}"
         badge = {"NOW": "0x2b6cb0", "BREAK": "0xd69e2e"}.get(shot["mode"])
         label = f"{sid}  {shot.get('size', '')}  {shot['mode']}"
@@ -284,13 +290,14 @@ def plan_shot(ep, shot):
         lines.append((item, t, t + secs))
         t += secs + GAP
     need = (t - GAP + TAIL) if lines else 0
-    return {"dur": round(max(shot.get("dur", 0), need, 1.0), 2), "lines": lines, "sounds": sounds}
+    return {"dur": round(max(shot.get("dur", 0), need, 1.0) + shot.get("hold", 0), 2), "lines": lines, "sounds": sounds}
 
 
 def step_cut(ep, spec, shots):
     work = ANIM / f"ep{ep}" / "build"
     work.mkdir(parents=True, exist_ok=True)
-    missing = [s["id"] for s in shots if s["mode"] != "CARD" and not (ANIM / f"ep{ep}" / "frames" / f"{s['id']}.jpg").exists()]
+    missing = [s["id"] for s in shots if s["mode"] != "CARD"
+               and not (ANIM / f"ep{ep}" / "frames" / f"{s.get('frame', s['id'])}.jpg").exists()]
     if missing:
         sys.exit(f"cut: missing frames for {', '.join(missing)}")
     plans = [plan_shot(ep, s) for s in shots]
